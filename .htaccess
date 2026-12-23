@@ -1,0 +1,99 @@
+# Enable Rewrite Engine
+RewriteEngine On
+
+# Home page for the folder (localhost would otherwise show default.php)
+DirectoryIndex Home.php index.php
+
+# ---------- Detect base path ----------
+# BASE = "/" on the live domain, "/appledetnalspecialities_oldcode/" on localhost.
+# All redirects below use %{ENV:BASE}, so the same file works in both places.
+RewriteCond %{REQUEST_URI}::$1 ^(.*?/)(.*)::\2$
+RewriteRule ^(.*)$ - [E=BASE:%1]
+
+# ---------- SEO redirects (301) ----------
+# Homepage duplicates -> /
+RewriteCond %{THE_REQUEST} \s[^?\s]*/(Home|home|index)(\.php)?[\s?]
+RewriteRule ^(Home|home|index)(\.php)?$ %{ENV:BASE} [R=301,L]
+
+# Old homepage blog links -> blog posts
+RewriteCond %{QUERY_STRING} (^|&)id=118(&|$)
+RewriteRule ^fullblog_newpage(\.php)?$ %{ENV:BASE}fullblog?id=dental-crowns-vs-veneers [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)id=117(&|$)
+RewriteRule ^fullblog_newpage(\.php)?$ %{ENV:BASE}fullblog?id=small-tooth-problems-warning-signs [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)id=116(&|$)
+RewriteRule ^fullblog_newpage(\.php)?$ %{ENV:BASE}fullblog?id=teeth-cleaning-vs-teeth-whitening-whats-the-difference [R=301,L]
+
+# Old underscore URLs -> treatment pages
+RewriteRule ^dental_implants_treatment_in_vizianagaram(\.php)?$ %{ENV:BASE}Dental-Implants-Treatment-In-Vizianagaram [R=301,L]
+RewriteRule ^gum_care_treatment_in_vizianagaram(\.php)?$ %{ENV:BASE}Gum-Care-Treatment-In-Vizianagaram [R=301,L]
+RewriteRule ^gum_surgery_treatment_in_vizianagaram(\.php)?$ %{ENV:BASE}Gum-Surgery-Treatment-In-Vizianagaram [R=301,L]
+RewriteRule ^rootcanal_treatment_in_vizianagaram(\.php)?$ %{ENV:BASE}Rootcanal-Treatment-In-Vizianagaram [R=301,L]
+RewriteRule ^periapical_surgery_treatment_in_vizianagaram(\.php)?$ %{ENV:BASE}Periapical-Surgery-Treatment-In-Vizianagaram [R=301,L]
+
+# Capitalised URLs -> real pages
+RewriteCond %{THE_REQUEST} \s[^?\s]*/Appointment(\.php)?[\s?]
+RewriteRule ^Appointment(\.php)?$ %{ENV:BASE}appointment [R=301,L]
+RewriteCond %{THE_REQUEST} \s[^?\s]*/Service[\s?]
+RewriteRule ^Service$ %{ENV:BASE}service [R=301,L]
+RewriteCond %{THE_REQUEST} \s[^?\s]*/Doctor[\s?]
+RewriteRule ^Doctor$ %{ENV:BASE}doctor [R=301,L]
+RewriteCond %{THE_REQUEST} \s[^?\s]*/Gallery[\s?]
+RewriteRule ^Gallery$ %{ENV:BASE}gallery [R=301,L]
+RewriteCond %{THE_REQUEST} \s[^?\s]*/Blogs[\s?]
+RewriteRule ^Blogs$ %{ENV:BASE}blogs [R=301,L]
+# ---------- end SEO redirects ----------
+
+# ============================================
+# ENVIRONMENT-BASED CONFIGURATION
+# ============================================
+# Skip PHP hiding rules if on AWS
+SetEnvIf Host "amazonaws.com" IS_AWS=1
+SetEnvIf Host "your-aws-domain.com" IS_AWS=1
+SetEnvIf Host "aws.yourdomain.com" IS_AWS=1
+
+# ============================================
+# PHP EXTENSION HIDING (NOT on AWS)
+# ============================================
+
+# Remove .php extension from URL
+# On localhost use 302 (browser does not cache it), on live use 301 (SEO)
+RewriteCond %{ENV:IS_AWS} !^1$
+RewriteCond %{HTTP_HOST} ^(localhost|127\.0\.0\.1)(:\d+)?$ [NC]
+RewriteCond %{THE_REQUEST} ^GET\ /[^?\s]+\.php [NC]
+RewriteRule ^(.*)\.php$ %{ENV:BASE}$1 [R=302,L,NE]
+
+RewriteCond %{ENV:IS_AWS} !^1$
+RewriteCond %{THE_REQUEST} ^GET\ /[^?\s]+\.php [NC]
+RewriteRule ^(.*)\.php$ %{ENV:BASE}$1 [R=301,L,NE]
+
+# Internal rewrite: Add .php extension if file exists
+RewriteCond %{ENV:IS_AWS} !^1$
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+?)/?$ $1.php [L,QSA]
+
+# Blog slug URLs: /some-blog-slug -> fullblog.php?id=some-blog-slug
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([a-zA-Z0-9_-]+)$ fullblog.php?id=$1 [L,QSA]
+
+# ============================================
+# COMMON SECURITY & OPTIMIZATION
+# ============================================
+
+# Prevent access to hidden files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
+
+# Character encoding
+AddDefaultCharset UTF-8
+
+# Compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript
+</IfModule>
