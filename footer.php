@@ -66,7 +66,7 @@
           <br>
           <strong>WhatsApp:</strong> <a href="https://wa.me/919494193344" target="_blank" rel="noopener">9494193344</a>
           <br>
-          <strong>Email:</strong> info@appledentalspecialities.com
+          <strong>Email:</strong> <a href="mailto:info@appledentalspecialities.com">info@appledentalspecialities.com</a>
         </p>
         <ul class="dsdl4-social-icons">
           <!-- <li><a href="#" class="dsdl4"><i class="fab fa-facebook-f"></i></a></li> -->
@@ -86,7 +86,7 @@
           <br>
           <strong>WhatsApp:</strong> <a href="https://wa.me/919494193344" target="_blank" rel="noopener">9494193344</a>
           <br>
-          <strong>Email:</strong> info@appledentalspecialities.com
+          <strong>Email:</strong> <a href="mailto:info@appledentalspecialities.com">info@appledentalspecialities.com</a>
         </p>
         <ul class="dsdl4-social-icons">
           <!-- <li><a href="#" class="dsdl4"><i class="fab fa-facebook-f"></i></a></li> -->

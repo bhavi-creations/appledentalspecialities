@@ -768,7 +768,7 @@ include "header.php";
         <!-- Section Header -->
         <div class="dsdl-section-header" data-aos="fade-up">
             <h4 class="text-primary section-subtitle">THE EXPERTS YOU TRUST</h4>
-            <h2 class="font-weight-bold section-title">Meet Our<strong> Dental Specialists</strong></h2>
+            <h2 class="font-weight-bold section-title">Meet Our<strong> Dental Team</strong></h2>
             <p class="text-muted section-description">Get to know our highly skilled and dedicated professionals.</p>
         </div>
 

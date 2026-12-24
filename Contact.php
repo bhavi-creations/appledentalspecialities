@@ -55,7 +55,7 @@ include 'header.php';
                     <p><i class="fas fa-map-marker-alt icon p-2" style="color: #007bff; margin-right: 10px;"></i> D.No.22-1-10, 1st Floor, A.G. Complex, Phool Baugh Road, Near Ambatisatram Jn., Vizianagaram - 535 002</p>
                     <p><i class="fas fa-phone icon  p-2" style="color: #007bff; margin-right: 10px;"></i> <a href="tel:+918922273430">08922 273430</a></p>
                     <p><i class="fas fa-phone icon  p-2" style="color: #007bff; margin-right: 10px;"></i> +91 9293056083</p>
-                    <p><i class="fas fa-envelope icon  p-2" style="color: #007bff; margin-right: 10px;"></i> info@appledentalspecialities.com</p>
+                    <p><i class="fas fa-envelope icon  p-2" style="color: #007bff; margin-right: 10px;"></i> <a href="mailto:info@appledentalspecialities.com">info@appledentalspecialities.com</a></p>
                     <p><i class="fas fa-clock icon  p-2" style="color: #007bff; margin-right: 10px;"></i> Mon-Sun: 9 AM - 9 PM
                         <br> Tuesday: 9 AM - 2 PM
                     </p>

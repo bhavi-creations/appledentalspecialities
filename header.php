@@ -332,7 +332,7 @@
         <div class="col-12 col-md-6 col-lg-4 d-none d-lg-flex align-items-center">
           <div class="header-item">
             <img src="images1/icons/email.png" alt="Email Icon" class="header_icons">
-            <p class="header-text ">Email:<br> <strong>info@appledentalspecialities.com </strong></p>
+            <p class="header-text ">Email:<br> <strong><a href="mailto:info@appledentalspecialities.com">info@appledentalspecialities.com</a></strong></p>
           </div>
         </div>
         <div class="col-12 col-md-6 col-lg-3 d-none d-lg-flex align-items-center">

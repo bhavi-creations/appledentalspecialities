@@ -3967,3 +3967,6 @@ a {
   .treatment-boxes-image { grid-column: 2; grid-row: 1 / 3; }
   .treatment-boxes--no-image { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Email links: wrap long addresses on small screens instead of cutting them off. */
+a[href^="mailto:"] { overflow-wrap: anywhere; }
