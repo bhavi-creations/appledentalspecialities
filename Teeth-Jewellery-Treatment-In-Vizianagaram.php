@@ -1,5 +1,5 @@
 <?php
-// Needs Bhavi Creations approval before it goes live.
+// Approved by Bhavi Creations (24 Dec 2026). Check on the test site before it goes live.
 require_once __DIR__ . '/includes/page-sections.php';
 $page = seo_page('S14');
 include 'header.php';

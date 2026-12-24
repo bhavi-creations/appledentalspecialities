@@ -1,0 +1,4 @@
+Require all denied
+<FilesMatch "^fix-old-blog-links(\.php)?$">
+    Require all granted
+</FilesMatch>

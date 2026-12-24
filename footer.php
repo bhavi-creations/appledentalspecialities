@@ -146,7 +146,7 @@
         <li><a href="Teeth-Jewellery-Treatment-In-Vizianagaram" class="dsdl4"><i class="fas fa-arrow-right"></i> Tooth Jewellery</a></li>
  
         <li><a href="Child-Pediatric-Dental-Care-Treatment-In-Vizianagaram" class="dsdl4"><i class="fas fa-arrow-right"></i> Child Dental Care</a></li>
-        <li><a href="Head-Neck-Treatment-In-Vizianagaram" class="dsdl4"><i class="fas fa-arrow-right"></i> Major Head &  Neck Surgeries </a></li>
+        <li><a href="Head-Neck-Treatment-In-Vizianagaram" class="dsdl4"><i class="fas fa-arrow-right"></i> Head & Neck Assessment</a></li>
       
           <li><a href="Ehs-Treatment-In-Vizianagaram" class="dsdl4"><i class="fas fa-arrow-right"></i> EHS Dental Treatment</a></li>
         </ul>

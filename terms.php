@@ -22,7 +22,7 @@ include "header.php";
             <p><strong>Country</strong> refers to: Andhra Pradesh, India</p>
         </li>
         <li>
-            <p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Agreement) refers to appledentalvzm.in/.</p>
+            <p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Agreement) refers to appledentalspecialities.in.</p>
         </li>
         <li>
             <p><strong>Device</strong> means any device that can access the Service such as a computer, a cellphone or a digital tablet.</p>
@@ -37,7 +37,7 @@ include "header.php";
             <p><strong>Third-party Social Media Service</strong> means any services or content (including data, information, products or services) provided by a third-party that may be displayed, included or made available by the Service.</p>
         </li>
         <li>
-            <p><strong>Website</strong> refers to appledentalvzm.in/, accessible from <a href="https://appledentalvzm.in/" rel="external nofollow noopener" target="_blank">https://appledentalvzm.in/</a></p>
+            <p><strong>Website</strong> refers to appledentalspecialities.in, accessible from <a href="https://appledentalspecialities.in/" rel="external nofollow noopener" target="_blank">https://appledentalspecialities.in/</a></p>
         </li>
         <li>
             <p><strong>You</strong> means the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable.</p>
@@ -86,7 +86,7 @@ include "header.php";
     <h2>Contact Us</h2>
     <p>If you have any questions about these Terms and Conditions, You can contact us:</p>
     <ul>
-        <li>By visiting this page on our website: <a href="https://appledentalvzm.in/" rel="external nofollow noopener" target="_blank">https://appledentalvzm.in/</a></li>
+        <li>By visiting this page on our website: <a href="https://appledentalspecialities.in/" rel="external nofollow noopener" target="_blank">https://appledentalspecialities.in/</a></li>
     </ul>
 </div>
 

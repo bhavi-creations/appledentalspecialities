@@ -12,9 +12,8 @@ include 'header.php';
 <?php render_top_answer($page); ?>
 
 <?php
-// No braces photo exists on the website yet (only a small menu icon). Per the content file,
-// the centre picture waits for Bhavi Creations to supply one; set $braces_img when it arrives.
-$braces_img = null;
+// Clear aligners image for now; replace with a braces photo when one is available.
+$braces_img = 'images1/services/services_img/s2.png';
 render_boxes([
     seo_box('When should I ask about braces?', <<<'HTML'
 <ul>
@@ -44,7 +43,7 @@ HTML),
     <li>Call the clinic if a wire pokes you or a bracket comes loose.</li>
 </ul>
 HTML),
-], $braces_img, 'Dental Braces in Vizianagaram'); ?>
+], $braces_img, 'Teeth straightening treatment in Vizianagaram'); ?>
 
 <?php render_below_boxes(null, [
     seo_section('Types of braces', seo_table('braces-types', ['Type', 'What to know'], [

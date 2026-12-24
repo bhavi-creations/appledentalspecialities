@@ -480,7 +480,7 @@ $PAGES = [
     ],
     'S16' => [
         // Information page only until onsite scope and referral arrangements are documented.
-        // Needs Bhavi Creations approval before it goes live.
+        // Approved by Bhavi Creations (24 Dec 2026). Check on the test site before it goes live.
         'path' => '/Head-Neck-Treatment-In-Vizianagaram', 'kind' => 'core', 'name' => 'Head and Neck Assessment', 'faq_schema' => true,
         'title' => 'Head and Neck Consultation in Vizianagaram | Apple Dental',
         'desc' => 'Learn when a persistent mouth ulcer, swelling or neck lump needs examination, what to bring and how a specialist referral may be arranged.',

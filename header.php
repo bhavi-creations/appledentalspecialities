@@ -400,7 +400,7 @@
                     <div class="col-4">
                       <li><a href="Teeth-Jewellery-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/smile.png" alt=""> Tooth Jewellery</a></li>
                       <li><a href="Child-Pediatric-Dental-Care-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/child.png" alt=""> Child Dental Care</a></li>
-                      <li><a href="Head-Neck-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/pain.png" alt=""> Major Head & Neck <br> Surgeries</a></li>
+                      <li><a href="Head-Neck-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/pain.png" alt=""> Head & Neck <br> Assessment</a></li>
                       <li><a href="Ehs-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/ehs.png" alt=""> EHS Dental Treatment</a></li>
                     </div>
                   </div>
@@ -487,7 +487,7 @@
                 <li><a href="Gum-Care-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/gumcare.png" alt=""> Gum Care</a></li>
                 <li><a href="Teeth-Jewellery-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/smile.png" alt=""> Tooth Jewellery</a></li>
                 <li><a href="Child-Pediatric-Dental-Care-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/child.png" alt=""> Child Dental Care</a></li>
-                <li><a href="Head-Neck-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/pain.png" alt=""> Major Head & Neck Surgeries</a></li>
+                <li><a href="Head-Neck-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/pain.png" alt=""> Head & Neck Assessment</a></li>
                 <li><a href="Ehs-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/ehs.png" alt=""> EHS Dental Treatment</a></li>
               </ul>
             </li>
