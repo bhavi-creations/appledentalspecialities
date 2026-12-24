@@ -1,6 +1,6 @@
 
 <?php
-require_once _DIR_ . '/blog_link_fix.php';
+require_once __DIR__ . '/blog_link_fix.php';
 require_once __DIR__ . '/includes/page-sections.php';
 $page = seo_page('S00');
 include "header.php";
