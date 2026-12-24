@@ -1,4 +1,6 @@
+
 <?php
+require_once _DIR_ . '/blog_link_fix.php';
 require_once __DIR__ . '/includes/page-sections.php';
 $page = seo_page('S00');
 include "header.php";
@@ -45,7 +47,7 @@ include "header.php";
     </div> -->
 </section>
 
-<h1 class="text-center my-4"><?= seo_e($page['h1']) ?></h1>
+<!-- <h1 class="text-center my-4"><?= seo_e($page['h1']) ?></h1> -->
 
 
 
