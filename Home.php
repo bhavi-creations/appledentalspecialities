@@ -6,7 +6,6 @@ include "header.php";
 
 
 
-<h1 class="text-center my-4"><?= seo_e($page['h1']) ?></h1>
 
 <!-- Hero Section -->
 <section class="home-slider owl-carousel">
@@ -45,6 +44,8 @@ include "header.php";
         <img src="images1/home/home_slider4.png" class="img-fluid" alt="">
     </div> -->
 </section>
+
+<h1 class="text-center my-4"><?= seo_e($page['h1']) ?></h1>
 
 
 
