@@ -1,4 +1,5 @@
 <?php
+require_once 'blog_link_fix.php'; 
 // 1. Database Connection
 include './db.connection/db_connection.php';
 
