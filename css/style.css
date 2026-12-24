@@ -3970,3 +3970,12 @@ a {
 
 /* Email links: wrap long addresses on small screens instead of cutting them off. */
 a[href^="mailto:"] { overflow-wrap: anywhere; }
+
+/* Header contact row: columns size to their text, one line per item, links match the header text.
+   Colour is set here so pages with a different body colour (fullblog) still show the labels. */
+.header-container .header-text { color: #212529; white-space: nowrap; }
+.header-container .header-text a { color: inherit; text-decoration: none; }
+.header-container .header-text a:hover, .header-container .header-text a:focus-visible { text-decoration: underline; }
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .header-container .header-text { font-size: 14px !important; }
+}

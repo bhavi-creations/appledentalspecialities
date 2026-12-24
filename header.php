@@ -314,7 +314,7 @@
   <!-- Header Section with Logo and Contact Info -->
   <section class="header-container d-none d-lg-block py-3">
     <div class="container">
-      <div class="row header-row">
+      <div class="row header-row justify-content-between">
         <!-- Logo Section -->
         <div class="col-6 col-md-6 col-lg-3 d-flex align-items-center ">
           <a class="navbar-brand" href="./">
@@ -323,19 +323,19 @@
         </div>
         <!-- Contact Information Section (Hidden on mobile) -->
         <!-- Contact Information Section (Hidden on mobile and tablet, visible on large devices) -->
-        <div class="col-12 col-md-6 col-lg-2 d-none d-lg-flex align-items-center">
+        <div class="col-12 col-md-6 col-lg-auto d-none d-lg-flex align-items-center">
           <div class="header-item">
             <img src="images1/icons/call.png" alt="Call Icon" class="header_icons">
             <p class="header-text">Phone: <strong><a href="tel:+918922273430">08922 273430</a></strong><br>WhatsApp: <strong><a href="https://wa.me/919494193344" target="_blank" rel="noopener">9494193344</a></strong></p>
           </div>
         </div>
-        <div class="col-12 col-md-6 col-lg-4 d-none d-lg-flex align-items-center">
+        <div class="col-12 col-md-6 col-lg-auto d-none d-lg-flex align-items-center">
           <div class="header-item">
             <img src="images1/icons/email.png" alt="Email Icon" class="header_icons">
             <p class="header-text ">Email:<br> <strong><a href="mailto:info@appledentalspecialities.com">info@appledentalspecialities.com</a></strong></p>
           </div>
         </div>
-        <div class="col-12 col-md-6 col-lg-3 d-none d-lg-flex align-items-center">
+        <div class="col-12 col-md-6 col-lg-auto d-none d-lg-flex align-items-center">
           <div class="header-item">
             <img src="images1/icons/time.png" alt="Time Icon" class="header_icons">
             <p class="header-text">Monday - sunday <br> <strong> 9 AM - 9 PM | <br> tuesday: 9 AM - 2 PM </strong></p>
