@@ -1,6 +1,20 @@
 <?php
 require_once __DIR__ . '/includes/page-sections.php';
 $page = seo_page('S02');
+$extra_head = <<<'HTML'
+<style>
+    .root-canal-steps {
+        display: grid;
+        gap: 1.5rem;
+    }
+    .root-canal-steps p { font-size: inherit; margin-bottom: 1rem; }
+    .root-canal-steps .card-body > :last-child { margin-bottom: 0; }
+    @media (min-width: 768px) {
+        .root-canal-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .root-canal-image { grid-column: 2; grid-row: 1 / 3; }
+    }
+</style>
+HTML;
 include 'header.php';
 
 ?>
@@ -10,174 +24,149 @@ include 'header.php';
     <h1 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;"><?= seo_e($page['h1']) ?></h1>
 </section>
 
-
-<!-- <section class="mt-5">
-    <div class="container">
-        <h1>Root Canal Treatment</h1>
-        <p>A root canal is a procedure to save a damaged or infected tooth by removing the infected pulp. It helps relieve pain, prevents further infection, and restores normal tooth function. The treated tooth is then sealed and often covered with a crown for protection.</p>
-    </div>
-</section> -->
-
-
-<section class="mt-5">
-    <div class="container">
-        <?php render_page_lead($page); ?>
-    </div>
-</section>
-
-<!-- <section class="my-5 dental-steps">
-
-     <div class="container mt-5">
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card shadow">
-                    <div class="overflow-hidden">
-                        <img src="images1/services/services_img/rootcanal1.png" class="card-img-top" alt="Image 1">
-                    </div>
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Step 1:</h5>
-                        <p class="card-text"> The dentist removes the infected pulp and cleans the root canals thoroughly.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-4">
-                <div class="card shadow">
-                    <div class="overflow-hidden">
-                        <img src="images1/services/services_img/rootcanal2.png" class="card-img-top" alt="Image 2">
-                    </div>
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Step 2:</h5>
-                        <p class="card-text"> The cleaned canals are filled with a biocompatible material to prevent reinfection.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-4">
-                <div class="card shadow">
-                    <div class="overflow-hidden">
-                        <img src="images1/services/services_img/rootcanal.png" class="card-img-top" alt="Image 3">
-                    </div>
-                    <div class="card-body text-center">
-                        <h5>Step 3:</h5>
-                        <p class="card-text"> A dental crown is placed over the tooth to restore its strength and appearance.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    
-
-</section> -->
-
-<section class="my-5 service_bg_page" aria-labelledby="patient-questions">
-    <div class="container my-4 dental-steps">
-        <h2 id="patient-questions" class="text-center mb-4">Common questions</h2>
-        <!-- Row 1: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][0][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][0][1]) ?></p>
-                    </div>
-
-
-
-                    <!-- <div class="card-body">
-                        <h5 class="card-title"> <strong>Reasons</strong> </h5>
-                        <p class="card-text text-left">
-                            1) Deep tooth decay reaching the pulp, causing infection <br>
-                            2) Cracked or damaged tooth allowing bacteria to enter</p>
-                    </div> -->
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][1][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][1][1]) ?></p>
-                    </div>
-
-
-                    <!-- <div class="card-body">
-                        <h5 class="card-title"> <strong>Symptoms</strong></h5>
-                        <p class="card-text">1) Persistent pain or sensitivity to hot and cold <br>
-                            2) Swelling or abscess near the affected tooth</p>
-                    </div> -->
-                </div>
-            </div>
-        </div>
-
-        <!-- Row 2: 1st and 3rd columns are empty, 2nd column contains an image -->
-        <div class="row">
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <!-- <img src="images1/services/1.png" class="card-img-top" alt="Image"> -->
-                    <img src="images1/services/services_img/rootcanal.jpg" class="card-img-top" alt="Root Canal Treatment in Vizianagaram">
-                    <!-- <div class="card-body">
-                    <img src="images1/services/1.png" alt="" class="img-fluid">
-                </div> -->
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-        </div>
-
-        <!-- Row 3: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][2][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][2][1]) ?></p>
-                    </div>
-
-
-
-                    <!-- <div class="card-body">
-                        <h5 class="card-title"> <strong>Treatment</strong></h5>
-                        <p class="card-text">
-                            1) Removal of infected pulp and cleaning of root canals <br>
-                            2) Sealing the tooth and placing a crown for protection</p>
-                    </div> -->
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][3][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][3][1]) ?></p>
-                    </div>
-
-                    <!-- <div class="card-body">
-                        <h5 class="card-title"> <strong>After Treatment</strong> </h5>
-                        <p class="card-text">
-                            1) Avoid hard foods and maintain proper oral hygiene <br>
-                            2) Follow up with the dentist for monitoring and crown placement</p>
-                    </div> -->
-
-
-
-                </div>
+<section class="container mt-5">
+    <div class="seo-lead">
+        <div class="seo-lead-card">
+            <span class="seo-lead-icon" aria-hidden="true"><i class="fa-solid fa-circle-info"></i></span>
+            <div class="seo-lead-body">
+                <h2 class="seo-lead-title"><?= seo_e($page['subheading']) ?></h2>
+                <p><?= seo_e($page['body']) ?></p>
             </div>
         </div>
     </div>
 </section>
 
-<?php render_related($page); render_cta($page); ?>
+<section class="my-5 service_bg_page">
+    <div class="container my-4 dental-steps root-canal-steps">
+        <div class="card">
+            <div class="card-body">
+                <h2 class="card-title h5 text-start">Reasons</h2>
+                <p>The soft tissue inside a tooth can become infected or damaged because of:</p>
+                <ul>
+                    <li>Deep tooth decay</li>
+                    <li>A cracked or broken tooth</li>
+                    <li>A leaking or damaged filling</li>
+                    <li>An injury to the tooth</li>
+                </ul>
+            </div>
+        </div>
 
+        <div class="card">
+            <div class="card-body">
+                <h2 class="card-title h5 text-start">Symptoms</h2>
+                <p>You may notice one or more of these signs:</p>
+                <ul>
+                    <li>Tooth pain that continues or wakes you at night</li>
+                    <li>Pain when you bite or chew</li>
+                    <li>Sensitivity to hot or cold that does not settle quickly</li>
+                    <li>Swelling or a pimple on the gum near the tooth</li>
+                    <li>A tooth that has become darker</li>
+                </ul>
+                <p>These signs can have other causes. A dentist needs to examine the tooth, and an X-ray may be needed, before recommending a root canal.</p>
+            </div>
+        </div>
 
+        <div class="card root-canal-image">
+            <img src="images1/services/services_img/rootcanal.jpg" class="card-img-top" alt="Root Canal Treatment in Vizianagaram">
+        </div>
+
+        <div class="card">
+            <div class="card-body">
+                <h2 class="card-title h5 text-start">Treatment</h2>
+                <ol>
+                    <li><strong>Examination:</strong> the dentist checks the tooth and takes an X-ray if needed.</li>
+                    <li><strong>Numbing:</strong> a local anaesthetic numbs the area.</li>
+                    <li><strong>Cleaning:</strong> the dentist opens the tooth, removes the damaged tissue and cleans the canals.</li>
+                    <li><strong>Filling:</strong> the canals are filled and sealed.</li>
+                    <li><strong>Protection:</strong> a filling or crown restores the tooth.</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-body">
+                <h2 class="card-title h5 text-start">After treatment</h2>
+                <ul>
+                    <li>Do not chew on the tooth until it has its final filling or crown.</li>
+                    <li>Wait until the numbness has gone before eating hot food.</li>
+                    <li>Brush twice a day and clean between your teeth.</li>
+                    <li>Attend the visit for the final filling or crown.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container seo-lead-body">
+    <aside class="seo-lead-card">
+        <p><strong>Get urgent medical help</strong> if swelling affects your breathing, swallowing, speaking or eye.</p>
+    </aside>
+
+    <section class="mt-5">
+        <h2 class="seo-related-title">How many visits are needed?</h2>
+        <p>Many root canals need two or more visits. Some teeth can be treated in one visit. The number depends on the infection, the shape of the roots and the final filling or crown. Your dentist will explain the plan after the examination.</p>
+    </section>
+
+    <section class="mt-5">
+        <h2 class="seo-related-title">Is root canal treatment painful?</h2>
+        <p>The tooth is numbed before treatment, so you should not feel pain during the procedure. Tell the dentist if you feel anything. The area may be sore for a few days afterwards. Call the clinic if pain or swelling gets worse.</p>
+    </section>
+
+    <section class="mt-5">
+        <h2 id="root-canal-comparison" class="seo-related-title">Root canal or tooth extraction?</h2>
+        <div class="table-responsive">
+            <table class="table table-bordered mb-0" aria-labelledby="root-canal-comparison">
+                <thead>
+                    <tr>
+                        <th scope="col">Question</th>
+                        <th scope="col">Root canal</th>
+                        <th scope="col">Extraction</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">What happens to the tooth?</th>
+                        <td>It is kept</td>
+                        <td>It is removed</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">When is it considered?</th>
+                        <td>The tooth can still be repaired</td>
+                        <td>The tooth cannot be repaired</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">What may follow?</th>
+                        <td>A filling or crown</td>
+                        <td>An implant, bridge or denture</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="mt-5">
+        <h2 class="seo-related-title">What affects the cost?</h2>
+        <p>The cost depends on which tooth is treated, how many canals it has, whether it was treated before and whether it needs a crown. Ask for a written estimate after your examination.</p>
+    </section>
+
+    <section class="mt-5">
+        <h2 class="seo-related-title">Root canal treatment under EHS</h2>
+        <p>Apple Dental Specialities receives patients using the Employees Health Scheme. Bring your health card and ask the EHS desk to confirm eligibility and approval before treatment. Read more about <strong><a href="<?= seo_e(seo_href('S17')) ?>">EHS dental treatment</a></strong>.</p>
+    </section>
+
+    <section class="mt-5">
+        <h2 class="seo-related-title">Visit Apple Dental Specialities</h2>
+        <p>The clinic is on the first floor of A.G. Complex, Phool Baugh Road, near Ambatisatram Junction in Vizianagaram. Dr. Kalyan Chakravarty, BDS, founded the clinic in 2010 and has training in rotary endodontics, a method that uses powered instruments to clean root canals.</p>
+    </section>
+</div>
+
+<?php render_page_faq($page); ?>
+
+<div class="seo-cta-wrap pt-4">
+    <div class="container">
+        <a class="seo-cta-btn" href="<?= seo_e(seo_href('S30')) ?>"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book an appointment</a>
+    </div>
+</div>
+
+<?php render_related($page); ?>
 <?php include 'footer.php'; ?>
