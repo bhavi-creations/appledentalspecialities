@@ -53,9 +53,10 @@ include 'header.php';
                 <div class="contact-info" style="background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
                     <h3 style="font-size: 1.5rem; margin-bottom: 20px; color: #333;">Contact Info</h3>
                     <p><i class="fas fa-map-marker-alt icon p-2" style="color: #007bff; margin-right: 10px;"></i> D.No.22-1-10, 1st Floor, A.G. Complex, Phool Baugh Road, Near Ambatisatram Jn., Vizianagaram - 535 002</p>
+                    <p><i class="fas fa-phone icon  p-2" style="color: #007bff; margin-right: 10px;"></i> <a href="tel:+918922273430">08922 273430</a></p>
                     <p><i class="fas fa-phone icon  p-2" style="color: #007bff; margin-right: 10px;"></i> +91 9293056083</p>
                     <p><i class="fas fa-envelope icon  p-2" style="color: #007bff; margin-right: 10px;"></i> info@appledentalvzm.in</p>
-                    <p><i class="fas fa-clock icon  p-2" style="color: #007bff; margin-right: 10px;"></i> Mon-Sun: 9 AM - 8 PM
+                    <p><i class="fas fa-clock icon  p-2" style="color: #007bff; margin-right: 10px;"></i> Mon-Sun: 9 AM - 9 PM
                         <br> Tuesday: 9 AM - 2 PM
                     </p>
                 </div>

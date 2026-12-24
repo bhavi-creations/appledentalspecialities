@@ -4,197 +4,58 @@ $page = seo_page('S05');
 include 'header.php';
 ?>
 
-
-
 <section class="dsdl-hero text-center" style="position: relative; height: 40vh; background-image: url('images1/about-bg.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center;">
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4);"></div>
     <h1 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;"><?= seo_e($page['h1']) ?></h1>
 </section>
 
+<?php render_top_answer($page); ?>
 
-<section class="mt-5">
-    <div class="container">
-        <!-- <h1>Periapical Surgery Treatment</h1> -->
-        <p>
-        <div class="container">
-            <?php render_page_lead($page); ?>
-        </div>
+<?php render_boxes([
+    seo_box('Reasons', <<<'HTML'
+<ul>
+    <li>Infection that remains after a root canal</li>
+    <li>A root canal that cannot be repeated through the top of the tooth</li>
+    <li>A problem near the root tip that needs a closer look</li>
+</ul>
+HTML),
+    seo_box('Symptoms', <<<'HTML'
+<ul>
+    <li>Pain or tenderness in a tooth that already had a root canal</li>
+    <li>Swelling or a pimple on the gum</li>
+    <li>Pain when biting</li>
+    <li>No pain, but an area of infection on an X-ray</li>
+</ul>
+HTML),
+    seo_box('Treatment', <<<'HTML'
+<ol>
+    <li><strong>Check:</strong> the dentist reviews the tooth, its crown, the gums and X-rays or a scan.</li>
+    <li><strong>Numbing:</strong> a local anaesthetic numbs the area.</li>
+    <li><strong>Opening:</strong> a small cut is made in the gum.</li>
+    <li><strong>Removal:</strong> infected tissue and the root tip are removed.</li>
+    <li><strong>Sealing:</strong> the end of the root may be sealed, and the gum is stitched.</li>
+</ol>
+HTML),
+    seo_box('After treatment', <<<'HTML'
+<ul>
+    <li>Take medicines as prescribed.</li>
+    <li>Eat soft food and keep the area clean as advised.</li>
+    <li>Do not smoke or pull your lip to look at the stitches.</li>
+    <li>Attend reviews. The bone around the root heals over several months.</li>
+</ul>
+<p>Call the clinic if swelling increases, bleeding does not stop or you have a fever.</p>
+HTML),
+], 'images1/services/services_img/s13.png', 'Periapical Surgery in Vizianagaram'); ?>
 
-        </p>
-    </div>
+<?php render_below_boxes(null, [
+    seo_section('Repeat root canal or surgery?', seo_table('root-end-comparison', ['Question', 'Repeat root canal', 'Root end surgery'], [
+        ['How is the root reached?', 'Through the tooth', 'Through the gum'],
+        ['When is it considered?', 'The canals can be reached and cleaned again', 'The canals cannot be reached, or infection remains'],
+        ['Are there stitches?', 'No', 'Usually yes'],
+    ]), 'root-end-comparison'),
+]); ?>
 
-
-
-    <!-- <div class="container">
-        <h1>Periapical Surgery Treatment</h1>
-        <p>Periapical surgery, also known as an apicoectomy, is a minor surgical procedure to remove infection at the root tip of a tooth. It is performed when a root canal alone cannot fully treat the infection. This procedure helps save the tooth and prevent further complications.
-
-        </p>
-    </div> -->
-</section>
-
-<!-- <section class="my-5 dental-steps">
-
-<div class="container mt-5">
-    <div class="row g-4">
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/peri1.png" class="card-img-top" alt="Image 1">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 1:</h5>
-                    <p class="card-text"> The dentist makes a small incision in the gum to access the infected root tip.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/peri2.png" class="card-img-top" alt="Image 2">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 2:</h5>
-                    <p class="card-text"> The infected tissue and root tip are carefully removed, and the area is cleaned.  
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/peri3.png" class="card-img-top" alt="Image 3">
-                </div>
-                <div class="card-body text-center">
-                    <h5 >Step 3:</h5>
-                    <p class="card-text">The root end is sealed with a filling, and the gum is sutured for proper healing.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-</section> -->
-
-<section class="my-5 service_bg_page" aria-labelledby="patient-questions">
-    <div class="container my-4 dental-steps">
-        <h2 id="patient-questions" class="text-center mb-4">Common questions</h2>
-        <!-- Row 1: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][0][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][0][1]) ?></p>
-                    </div>
-
-                    <!-- <div class="card-body">
-                        <h5 class="card-title"> <strong>Reasons</strong> </h5>
-                        <p class="card-text text-left">
-                            Persistent infection or abscess at the root tip of a tooth
-                            <br>
-                            2) Failed root canal treatment requiring further intervention
-                        </p>
-                    </div> -->
-
-
-
-
-
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][1][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][1][1]) ?></p>
-                    </div>
-
-                    <!-- <div class="card-body">
-                        <h5 class="card-title"> <strong>Symptoms</strong></h5>
-                        <p class="card-text">1)Swelling or tenderness near the affected tooth<br>
-                            2) Recurring pain even after root canal treatment
-
-
-                        </p>
-                    </div> -->
-
-
-
-
-
-
-
-                </div>
-            </div>
-        </div>
-
-        <!-- Row 2: 1st and 3rd columns are empty, 2nd column contains an image -->
-        <div class="row">
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <!-- <img src="images1/services/1.png" class="card-img-top" alt="Image"> -->
-                    <img src="images1/services/services_img/s13.png" class="card-img-top" alt="Periapical Surgery in Vizianagaram">
-                    <!-- <div class="card-body">
-                    <img src="images1/services/1.png" alt="" class="img-fluid">
-                </div> -->
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-        </div>
-
-        <!-- Row 3: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][2][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][2][1]) ?></p>
-                    </div>
-
-
-                    <!-- <div class="card-body">
-                        <h5 class="card-title"> <strong>Treatment</strong></h5>
-                        <p class="card-text">
-                            1)Surgical removal of infected tissue and root tip
-                            <br>
-                            2)Sealing the root end to prevent further infection
-                        </p>
-                    </div> -->
-
-
-
-
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][3][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][3][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<?php render_related($page); render_cta($page); ?>
-
-
-
+<?php render_page_faq($page); ?>
+<?php render_buttons([['Book a review of your treated tooth', seo_href('S30'), 'fa-calendar-check']]); ?>
+<?php render_related($page); ?>
 <?php include 'footer.php'; ?>

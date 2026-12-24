@@ -22,7 +22,7 @@ include 'header.php';
                 <!-- Gallery Item 1 -->
                 <div class="col-md-4">
                     <div class="NR-gallery-item">
-                        <img src="images1/before-after1.jpg" alt="Teeth whitening with before and after views" class="img-fluid">
+                        <img loading="lazy" src="images1/before-after1.jpg" alt="Teeth whitening with before and after views" class="img-fluid">
                         <div class="NR-overlay">
                             <div class="NR-overlay-text">Teeth Whitening</div>
                         </div>
@@ -31,7 +31,7 @@ include 'header.php';
                 <!-- Gallery Item 2 -->
                 <div class="col-md-4">
                     <div class="NR-gallery-item">
-                        <img src="images1/before-after2.jpg" alt="Composite restoration with before and after views" class="img-fluid">
+                        <img loading="lazy" src="images1/before-after2.jpg" alt="Composite restoration with before and after views" class="img-fluid">
                         <div class="NR-overlay">
                             <div class="NR-overlay-text">Composite Restoration</div>
                         </div>
@@ -40,7 +40,7 @@ include 'header.php';
                 <!-- Gallery Item 3 -->
                 <div class="col-md-4">
                     <div class="NR-gallery-item">
-                        <img src="images1/before-after3.jpg" alt="Front tooth gap closure with before and after views" class="img-fluid">
+                        <img loading="lazy" src="images1/before-after3.jpg" alt="Front tooth gap closure with before and after views" class="img-fluid">
                         <div class="NR-overlay">
                             <div class="NR-overlay-text">Space Closure</div>
                         </div>
@@ -49,7 +49,7 @@ include 'header.php';
                 <!-- Gallery Item 4 -->
                 <div class="col-md-4">
                     <div class="NR-gallery-item">
-                        <img src="images1/before-after4.jpg" alt="Crowns, bridges and veneers with before and after views" class="img-fluid">
+                        <img loading="lazy" src="images1/before-after4.jpg" alt="Crowns, bridges and veneers with before and after views" class="img-fluid">
                         <div class="NR-overlay">
                             <div class="NR-overlay-text">Crown, Bridges & veneers</div>
                         </div>
@@ -58,7 +58,7 @@ include 'header.php';
                 <!-- Gallery Item 5 -->
                 <div class="col-md-4">
                     <div class="NR-gallery-item">
-                        <img src="images1/before-after5.jpg" alt="Zirconia crown with before and after views" class="img-fluid">
+                        <img loading="lazy" src="images1/before-after5.jpg" alt="Zirconia crown with before and after views" class="img-fluid">
                         <div class="NR-overlay">
                             <div class="NR-overlay-text">Zirconia Crown</div>
                         </div>

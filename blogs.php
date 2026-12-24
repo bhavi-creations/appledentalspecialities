@@ -113,7 +113,7 @@ include 'header.php';
                   <div class='post-box card_bg_div_box'>
                       <figure>
                           <a href='{$final_url}' aria-label='{$article_title}'>
-                              <img src='{$image_path}' alt='' class='img-fluid blog_box_image'>
+                              <img loading='lazy' src='{$image_path}' alt='' class='img-fluid blog_box_image'>
                           </a>
                       </figure>
 

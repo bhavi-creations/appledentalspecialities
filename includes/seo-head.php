@@ -39,6 +39,28 @@ if ($home) {
             'postalCode' => '535002', 'addressCountry' => 'IN'
         ]
     ];
+    // Clinic phone, hours and location (content file, 24 Dec 2026).
+    $g[0]['telephone'] = '+918922273430';
+    $g[0]['image'] = 'https://appledentalspecialities.in/images1/apple-dental-vzm-logo.png';
+    $g[0]['geo'] = [
+        '@type' => 'GeoCoordinates',
+        'latitude' => 18.1150644,
+        'longitude' => 83.4140839
+    ];
+    $g[0]['openingHoursSpecification'] = [
+        [
+            '@type' => 'OpeningHoursSpecification',
+            'dayOfWeek' => ['Monday','Wednesday','Thursday','Friday','Saturday','Sunday'],
+            'opens' => '09:00',
+            'closes' => '21:00'
+        ],
+        [
+            '@type' => 'OpeningHoursSpecification',
+            'dayOfWeek' => 'Tuesday',
+            'opens' => '09:00',
+            'closes' => '14:00'
+        ]
+    ];
     // F15: telephone and openingHours are added only after the clinic owner
     // confirms them (F9). Fill these in config once confirmed.
     $clinic = $clinic ?? ['phoneE164' => '', 'hoursConfirmed' => false];
@@ -74,6 +96,19 @@ if ($isArticle) {
     if (!empty($page['authorName'])) {
         $g[$k]['author'] = ['@type' => 'Person', 'name' => $page['authorName']];
     }
+}
+// Common questions: only the pages in the content file (faq_schema), using the same
+// questions and answers visitors see. Page data stores each item as [question, answer].
+if (!empty($page['faq']) && !empty($page['faq_schema'])) {
+    $items = [];
+    foreach ($page['faq'] as $row) {
+        $items[] = [
+            '@type' => 'Question',
+            'name' => $row[0],
+            'acceptedAnswer' => ['@type' => 'Answer', 'text' => $row[1]]
+        ];
+    }
+    $g[] = ['@type' => 'FAQPage', '@id' => $url . '#faq', 'mainEntity' => $items];
 }
 $data = ['@context' => 'https://schema.org', '@graph' => $g];
 ?>

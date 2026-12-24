@@ -304,7 +304,7 @@
     <div class="marquee_content">
       <marquee behavior="scroll" direction="left" class="marquee">
         <p class="marquee_section">
-          Apple Dental Specialities: Your Trusted Partner for Comprehensive Oral Health. &nbsp; &nbsp;&nbsp;&nbsp; Experience the Future of Dentistry with Apple Dental Specialities Advanced Solutions &nbsp; &nbsp;&nbsp;&nbsp; <a href="Ehs-Treatment-In-Vizianagaram">EHS enquiries</a>
+          Apple Dental Specialities: Your Trusted Partner for Comprehensive Oral Health. &nbsp; &nbsp;&nbsp;&nbsp; Experience the Future of Dentistry with Apple Dental Specialities Advanced Solutions &nbsp; &nbsp;&nbsp;&nbsp; <a href="Ehs-Treatment-In-Vizianagaram">EHS Available</a>
         </p>
 
       </marquee>
@@ -326,7 +326,7 @@
         <div class="col-12 col-md-6 col-lg-2 d-none d-lg-flex align-items-center">
           <div class="header-item">
             <img src="images1/icons/call.png" alt="Call Icon" class="header_icons">
-            <p class="header-text">Mobile No:<br><strong> 9494193344 </strong></p>
+            <p class="header-text">Phone: <strong><a href="tel:+918922273430">08922 273430</a></strong><br>WhatsApp: <strong><a href="https://wa.me/919494193344" target="_blank" rel="noopener">9494193344</a></strong></p>
           </div>
         </div>
         <div class="col-12 col-md-6 col-lg-4 d-none d-lg-flex align-items-center">
@@ -338,7 +338,7 @@
         <div class="col-12 col-md-6 col-lg-3 d-none d-lg-flex align-items-center">
           <div class="header-item">
             <img src="images1/icons/time.png" alt="Time Icon" class="header_icons">
-            <p class="header-text">Monday - sunday <br> <strong> 9 AM - 8 PM | <br> tuesday: 9 AM - 2 PM </strong></p>
+            <p class="header-text">Monday - sunday <br> <strong> 9 AM - 9 PM | <br> tuesday: 9 AM - 2 PM </strong></p>
           </div>
         </div>
 
@@ -389,6 +389,7 @@
                     <div class="col-4">
                       <li><a href="Dental-Veneers-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/veneer.png" alt=""> Veneers</a></li>
                       <li><a href="Clear-Aligners-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/aligners.png" alt=""> Aligners</a></li>
+                      <li><a href="Braces-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/braces.png" alt=""> Braces</a></li>
                       <li><a href="Laser-Dentistry-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/laser.png" alt=""> Laser Dentistry</a></li>
                       <li><a href="Teeth-Whitening-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/tooth-whitening.png" alt=""> Teeth Whitening</a></li>
                       <li><a href="Smile-Makeover-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/smiling.png" alt=""> Smile Makeovers</a></li>
@@ -400,7 +401,7 @@
                       <li><a href="Teeth-Jewellery-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/smile.png" alt=""> Tooth Jewellery</a></li>
                       <li><a href="Child-Pediatric-Dental-Care-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/child.png" alt=""> Child Dental Care</a></li>
                       <li><a href="Head-Neck-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/pain.png" alt=""> Major Head & Neck <br> Surgeries</a></li>
-                      <li><a href="Ehs-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/ehs.png" alt=""> EHS enquiries</a></li>
+                      <li><a href="Ehs-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/ehs.png" alt=""> EHS Dental Treatment</a></li>
                     </div>
                   </div>
                 </div>
@@ -479,6 +480,7 @@
                 <li><a href="Dental-Crown-Bridge-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/crown.png" alt=""> Crowns & Bridge</a></li>
                 <li><a href="Dental-Veneers-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/veneer.png" alt=""> Veneers</a></li>
                 <li><a href="Clear-Aligners-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/aligners.png" alt=""> Aligners</a></li>
+                      <li><a href="Braces-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/braces.png" alt=""> Braces</a></li>
                 <li><a href="Laser-Dentistry-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/laser.png" alt=""> Laser Dentistry</a></li>
                 <li><a href="Teeth-Whitening-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/tooth-whitening.png" alt=""> Teeth Whitening</a></li>
                 <li><a href="Smile-Makeover-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/smiling.png" alt=""> Smile Makeovers</a></li>
@@ -486,7 +488,7 @@
                 <li><a href="Teeth-Jewellery-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/smile.png" alt=""> Tooth Jewellery</a></li>
                 <li><a href="Child-Pediatric-Dental-Care-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/child.png" alt=""> Child Dental Care</a></li>
                 <li><a href="Head-Neck-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/pain.png" alt=""> Major Head & Neck Surgeries</a></li>
-                <li><a href="Ehs-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/ehs.png" alt=""> EHS enquiries</a></li>
+                <li><a href="Ehs-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/ehs.png" alt=""> EHS Dental Treatment</a></li>
               </ul>
             </li>
 

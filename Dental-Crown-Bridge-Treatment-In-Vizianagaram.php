@@ -4,140 +4,69 @@ $page = seo_page('S07');
 include 'header.php';
 ?>
 
-
 <section class="dsdl-hero text-center" style="position: relative; height: 40vh; background-image: url('images1/about-bg.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center;">
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4);"></div>
     <h1 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;"><?= seo_e($page['h1']) ?></h1>
 </section>
 
-
-<section class="mt-5">
-<div class="container">
-<?php render_page_lead($page); ?>
-</div>
-</section>
-
-<!-- <section class="my-5 dental-steps">
-<div class="container mt-5">
-    <div class="row g-4">
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/crown1.png" class="card-img-top" alt="Image 1">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 1:</h5>
-                    <p class="card-text">The dentist prepares the tooth/teeth and takes impressions for a custom fit.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/crown2.png" class="card-img-top" alt="Image 2">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 2:</h5>
-                    <p class="card-text"> A temporary crown or bridge is placed while the permanent one is crafted.
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/crown3.png" class="card-img-top" alt="Image 3">
-                </div>
-                <div class="card-body text-center">
-                    <h5 >Step 3:</h5>
-                    <p class="card-text">The final crown or bridge is securely bonded, restoring your smile and bite.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-</section> -->
-
-
-<section class="my-5 service_bg_page" aria-labelledby="patient-questions">
-    <div class="container my-4 dental-steps">
-        <h2 id="patient-questions" class="text-center mb-4">Common questions</h2>
-        <!-- Row 1: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][0][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][0][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][1][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][1][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Row 2: 1st and 3rd columns are empty, 2nd column contains an image -->
-        <div class="row">
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <!-- <img src="images1/services/1.png" class="card-img-top" alt="Image"> -->
-                    <img src="images1/services/services_img/crown3.png" class="card-img-top" alt="Dental Crowns & Bridges in Vizianagaram">
-                    <!-- <div class="card-body">
-                    <img src="images1/services/1.png" alt="" class="img-fluid">
-                </div> -->
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-        </div>
-
-        <!-- Row 3: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][2][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][2][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][3][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][3][1]) ?></p>
-                    </div>
-                </div>
+<section class="container mt-5">
+    <div class="seo-lead">
+        <div class="seo-lead-card">
+            <span class="seo-lead-icon" aria-hidden="true"><i class="fa-solid fa-circle-info"></i></span>
+            <div class="seo-lead-body">
+                <h2 id="crown-bridge-difference" class="seo-lead-title"><?= seo_e($page['subheading']) ?></h2>
+                <p><?= seo_e($page['body']) ?></p>
+                <?= seo_table('crown-bridge-difference', ['Question', 'Crown', 'Bridge'], [
+                    ['Is the tooth still there?', 'Yes, but it is weak or damaged', 'No, there is a gap'],
+                    ['What does it do?', 'Covers and protects the tooth', 'Replaces the missing tooth'],
+                    ['Are nearby teeth prepared?', 'No', 'Usually yes'],
+                ]) ?>
             </div>
         </div>
     </div>
 </section>
 
-<?php render_related($page); render_cta($page); ?>
+<?php render_boxes([
+    seo_box('Reasons', <<<'HTML'
+<ul>
+    <li>A large cavity or an old, large filling</li>
+    <li>A cracked or worn tooth</li>
+    <li>Protection after a root canal</li>
+    <li>One or more missing teeth</li>
+</ul>
+HTML),
+    seo_box('Symptoms', <<<'HTML'
+<ul>
+    <li>Pain when you bite</li>
+    <li>A broken or worn tooth</li>
+    <li>A gap that affects chewing or speech</li>
+    <li>An old crown that is loose or broken</li>
+</ul>
+HTML),
+    seo_box('Treatment', <<<'HTML'
+<ol>
+    <li><strong>Check:</strong> the dentist examines the tooth, gums and bite, and takes an X-ray if needed.</li>
+    <li><strong>Preparation:</strong> the tooth is shaped to make space for the crown.</li>
+    <li><strong>Record:</strong> a scan or mould is taken for the dental lab.</li>
+    <li><strong>Temporary cover:</strong> protects the tooth while the crown or bridge is made.</li>
+    <li><strong>Fitting:</strong> the dentist checks the fit, bite and colour, then fixes it.</li>
+</ol>
+HTML),
+    seo_box('After treatment', <<<'HTML'
+<ul>
+    <li>Avoid hard and sticky food until the final crown is fixed.</li>
+    <li>Brush along the gum line.</li>
+    <li>Clean under a bridge with the brush or floss the dentist recommends.</li>
+    <li>Return if the bite feels high or the crown feels loose.</li>
+</ul>
+HTML),
+], 'images1/services/services_img/crown3.png', 'Dental Crowns & Bridges in Vizianagaram'); ?>
 
+<?php render_below_boxes(null, [
+    seo_section('What affects the cost?', '<p>The cost depends on the material, the number of teeth and whether you need a filling or root canal first. Common materials include metal, metal with ceramic, and full ceramic such as zirconia. Ask which ones suit your tooth.</p>'),
+]); ?>
 
-
-
-
-
+<?php render_page_faq($page); ?>
+<?php render_buttons([['Book a crown or bridge consultation', seo_href('S30'), 'fa-calendar-check']]); ?>
+<?php render_related($page); ?>
 <?php include 'footer.php'; ?>

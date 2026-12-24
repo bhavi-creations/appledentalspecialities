@@ -24,7 +24,7 @@
                 <!-- Service 1 -->
                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="service-box" id="">
-                        <img src="images1/services/1.jpg" alt="Routine Checkups" class="img-fluid">
+                        <img loading="lazy" src="images1/services/1.jpg" alt="Routine Checkups" class="img-fluid">
                         <div class="service-content">
                             <h3 class="service-title">Dental Implants</h3>
                             <!--    <p class="service-description">
@@ -44,7 +44,7 @@
                 <!-- Service 2 -->
                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
                     <div class="service-box" id="">
-                        <img src="images1/services/2.jpg" alt="" class="img-fluid">
+                        <img loading="lazy" src="images1/services/2.jpg" alt="" class="img-fluid">
                         <div class="service-content">
                             <h3 class="service-title">Advanced Root canal treatment</h3>
                             <!--  <p class="service-description"><span class="highlight">The Advanced Root Canal Treatments we use.</span></p> -->
@@ -63,7 +63,7 @@
                 <!-- Service 3 -->
                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
                     <div class="service-box" id="orthodontics">
-                        <img src="images1/services/3.jpg" alt="" class="img-fluid">
+                        <img loading="lazy" src="images1/services/3.jpg" alt="" class="img-fluid">
                         <div class="service-content">
                             <h3 class="service-title">Minor Oral Surgeries</h3>
 
@@ -82,7 +82,7 @@
                 <!-- Service 4 -->
                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
                     <div class="service-box" id="">
-                        <img src="images1/services/4.jpg" alt="" class="img-fluid">
+                        <img loading="lazy" src="images1/services/4.jpg" alt="" class="img-fluid">
                         <div class="service-content">
                             <h3 class="service-title">Major Head & Neck Surgeries </h3>
 
@@ -97,7 +97,7 @@
                 <!-- Service 5 -->
                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="500">
                     <div class="service-box" id="dental-implants">
-                        <img src="images1/services/5.jpg" alt="Dental Implants" class="img-fluid">
+                        <img loading="lazy" src="images1/services/5.jpg" alt="Dental Implants" class="img-fluid">
                         <div class="service-content">
                             <h3 class="service-title">Laser Dentistry</h3>
 
@@ -113,7 +113,7 @@
                 <!-- Service 6 -->
                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="600">
                     <div class="service-box" id="emergency-dental-care">
-                        <img src="images1/services/6.jpg" alt="Emergency Dental Care" class="img-fluid">
+                        <img loading="lazy" src="images1/services/6.jpg" alt="Emergency Dental Care" class="img-fluid">
                         <div class="service-content">
                             <h3 class="service-title">smile Designing & Make overs</h3>
 
@@ -147,7 +147,7 @@
                 <!-- Service 7 -->
                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="700">
                     <div class="service-box" id="routine-checkups">
-                        <img src="images1/services/7.jpg" alt="Routine Checkups" class="img-fluid">
+                        <img loading="lazy" src="images1/services/7.jpg" alt="Routine Checkups" class="img-fluid">
                         <div class="service-content">
                             <h3 class="service-title">Child Dental Care</h3>
 
@@ -163,7 +163,7 @@
                 <!-- Service 8 -->
                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="800">
                     <div class="service-box" id="cosmetic-dentistry">
-                        <img src="images1/services/8.jpg" alt="Replacement solutions" class="img-fluid">
+                        <img loading="lazy" src="images1/services/8.jpg" alt="Replacement solutions" class="img-fluid">
                         <div class="service-content">
                             <h3 class="service-title">Replacement solutions</h3>
                             <ul class="icon-list">
@@ -184,7 +184,7 @@
                 <!-- Service 9 -->
                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="800">
                     <div class="service-box" id="cosmetic-dentistry">
-                        <img src="images1/services/9.jpg" alt="Replacement solutions" class="img-fluid">
+                        <img loading="lazy" src="images1/services/9.jpg" alt="Replacement solutions" class="img-fluid">
                         <div class="service-content">
                             <h3 class="service-title">EHS</h3>
                             <ul class="icon-list">

@@ -1,6 +1,6 @@
 <!-- WhatsApp Chat Button -->
 <!-- <a href="https://wa.me/+91 9494193344" target="_blank" class="whatsapp-chat">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat" />
+  <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat" />
 </a> -->
 <!-- <style>
   .whatsapp-chat {
@@ -49,7 +49,7 @@
     <div class="row dsdl4">
       <!-- About Section -->
       <!-- <div class="col-md-4 dsdl4-about-section " data-aos="fade-right">
-        <img src="images1/apple.jpg" alt="About Us Image" class="dsdl4-about-image">
+        <img loading="lazy" src="images1/apple.jpg" alt="About Us Image" class="dsdl4-about-image">
         <p class="dsdl4-footer-text">
           "The art & science behind your smile."
           <br> We do ordinary things in an extraordinary way.
@@ -62,7 +62,9 @@
          
         <h2 class=" ">Contact Us</h2>
         <p class=" ">
-          <strong>Phone:</strong> +91 9494193344
+          <strong>Phone:</strong> <a href="tel:+918922273430">08922 273430</a>
+          <br>
+          <strong>WhatsApp:</strong> <a href="https://wa.me/919494193344" target="_blank" rel="noopener">9494193344</a>
           <br>
           <strong>Email:</strong> info@appledentalspecialities.com
         </p>
@@ -80,7 +82,9 @@
         </div>
         <h4 class="dsdl4-footer-title">Contact Us</h4>
         <p class="dsdl4-footer-text">
-          <strong>Phone:</strong> +91 9494193344
+          <strong>Phone:</strong> <a href="tel:+918922273430">08922 273430</a>
+          <br>
+          <strong>WhatsApp:</strong> <a href="https://wa.me/919494193344" target="_blank" rel="noopener">9494193344</a>
           <br>
           <strong>Email:</strong> info@appledentalspecialities.com
         </p>
@@ -144,7 +148,7 @@
         <li><a href="Child-Pediatric-Dental-Care-Treatment-In-Vizianagaram" class="dsdl4"><i class="fas fa-arrow-right"></i> Child Dental Care</a></li>
         <li><a href="Head-Neck-Treatment-In-Vizianagaram" class="dsdl4"><i class="fas fa-arrow-right"></i> Major Head &  Neck Surgeries </a></li>
       
-          <li><a href="Ehs-Treatment-In-Vizianagaram" class="dsdl4"><i class="fas fa-arrow-right"></i> EHS enquiries</a></li>
+          <li><a href="Ehs-Treatment-In-Vizianagaram" class="dsdl4"><i class="fas fa-arrow-right"></i> EHS Dental Treatment</a></li>
         </ul>
       </div>
 
@@ -165,7 +169,7 @@
             <div class="footer-widget__copyright-info info-direction d-flex flex-row justify-content-end align-items-center">
               <a href="https://bhavicreations.com/" target="_blank" class="brand gap d-flex align-items-center">
                 <p class="mini_text last_text space gap mb-0">Branding By @</p>
-                <img src="images1/icons/Bhavi_Branding_Stamp.png" class="img-fluid brand_image space" alt="" style="width: 50px; height: 50px;">
+                <img loading="lazy" src="images1/icons/Bhavi_Branding_Stamp.png" class="img-fluid brand_image space" alt="" style="width: 50px; height: 50px;">
               </a>
             </div>
           </div>
@@ -178,7 +182,7 @@
 
 </footer>
 
-<a href="https://api.whatsapp.com/send?phone=9494193344" style="color: #fff;" class="whatsapp-link"
+<a href="https://wa.me/919494193344" style="color: #fff;" class="whatsapp-link"
   target="_blank">
   <i class="fab fa-whatsapp"></i>
 </a>

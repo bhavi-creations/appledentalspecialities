@@ -4,137 +4,62 @@ $page = seo_page('S11');
 include 'header.php';
 ?>
 
-
 <section class="dsdl-hero text-center" style="position: relative; height: 40vh; background-image: url('images1/about-bg.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center;">
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4);"></div>
     <h1 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;"><?= seo_e($page['h1']) ?></h1>
 </section>
 
+<?php render_top_answer($page); ?>
 
-<section class="mt-5">
-<div class="container">
-<?php render_page_lead($page); ?>
-</div>
-</section>
+<?php render_boxes([
+    seo_box('Reasons', <<<'HTML'
+<ul>
+    <li>Stains from tea, coffee or tobacco</li>
+    <li>Teeth that have darkened with age</li>
+    <li>Some medicines</li>
+    <li>An injury to a tooth</li>
+</ul>
+HTML),
+    seo_box('Symptoms', <<<'HTML'
+<ul>
+    <li>Yellow or dull teeth</li>
+    <li>Brown stains</li>
+    <li>Uneven tooth colour</li>
+    <li>One tooth that is darker than the others</li>
+</ul>
+<p>A single dark tooth needs an examination, because the cause may be inside the tooth.</p>
+HTML),
+    seo_box('Treatment', <<<'HTML'
+<ol>
+    <li><strong>Check:</strong> the dentist looks for decay, gum disease and sensitivity.</li>
+    <li><strong>Cleaning:</strong> removes surface stains and tartar if needed.</li>
+    <li><strong>Protection:</strong> the gums are covered to keep the gel away.</li>
+    <li><strong>Whitening:</strong> the gel is applied for the planned time.</li>
+    <li><strong>Review:</strong> the dentist checks the colour and any sensitivity.</li>
+</ol>
+HTML),
+    seo_box('After treatment', <<<'HTML'
+<ul>
+    <li>Teeth may be sensitive for a short time. Avoid very hot and very cold food if it hurts.</li>
+    <li>Limit tea, coffee and other foods that stain for the first two days.</li>
+    <li>Do not smoke or chew tobacco.</li>
+    <li>Brush twice a day.</li>
+</ul>
+HTML),
+], 'images1/services/services_img/s7.png', 'Teeth Whitening in Vizianagaram'); ?>
 
-<!-- <section class="my-5 dental-steps">
+<?php render_below_boxes(null, [
+    seo_section('Teeth cleaning or whitening?', seo_table('cleaning-whitening', ['Question', 'Cleaning', 'Whitening'], [
+        ['What does it do?', 'Removes plaque, tartar and surface stains', 'Lightens the natural tooth colour'],
+        ['Is it needed for gum health?', 'Often', 'No, it is cosmetic'],
+        ['Which comes first?', 'Cleaning', 'Whitening, once teeth and gums are healthy'],
+    ]), 'cleaning-whitening'),
+    seo_section('How long does whitening last?', '<p>Whitening is not permanent. With care it may last for up to about three years. Tea, coffee and tobacco can bring stains back sooner.</p>'),
+    seo_section('Who should avoid it?', '<p>Whitening is not recommended for people under 18, or during pregnancy and breastfeeding. Tooth decay and gum disease need treatment first.</p>'),
+    seo_section('What affects the cost?', '<p>The cost depends on the whitening method, the number of visits and whether you need cleaning or other treatment first.</p>'),
+]); ?>
 
-<div class="container mt-5">
-    <div class="row g-4">
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/teeth_whitening2.png" class="card-img-top" alt="Image 1">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 1:</h5>
-                    <p class="card-text">  A protective barrier is applied to shield the gums from the whitening agent.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/teeth_whitening1.png" class="card-img-top" alt="Image 2">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 2:</h5>
-                    <p class="card-text"> A whitening gel or laser treatment is used to break down stains on the teeth.
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/teeth_whitening3.png" class="card-img-top" alt="Image 3">
-                </div>
-                <div class="card-body text-center">
-                    <h5 >Step 3:</h5>
-                    <p class="card-text">he teeth are rinsed, and results are evaluated for a visibly brighter smile.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-</section> -->
-
-
-<section class="my-5 service_bg_page" aria-labelledby="patient-questions">
-    <div class="container my-4 dental-steps">
-        <h2 id="patient-questions" class="text-center mb-4">Common questions</h2>
-        <!-- Row 1: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][0][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][0][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][1][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][1][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Row 2: 1st and 3rd columns are empty, 2nd column contains an image -->
-        <div class="row">
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <!-- <img src="images1/services/1.png" class="card-img-top" alt="Image"> -->
-                    <img src="images1/services/services_img/s7.png" class="card-img-top" alt="Teeth Whitening in Vizianagaram">
-                    <!-- <div class="card-body">
-                    <img src="images1/services/1.png" alt="" class="img-fluid">
-                </div> -->
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-        </div>
-
-        <!-- Row 3: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][2][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][2][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][3][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][3][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<?php render_related($page); render_cta($page); ?>
-
-
+<?php render_page_faq($page); ?>
+<?php render_buttons([['Book a whitening check', seo_href('S30'), 'fa-calendar-check']]); ?>
+<?php render_related($page); ?>
 <?php include 'footer.php'; ?>

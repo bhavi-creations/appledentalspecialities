@@ -1,139 +1,46 @@
 <?php
+// Needs Bhavi Creations approval before it goes live.
 require_once __DIR__ . '/includes/page-sections.php';
 $page = seo_page('S14');
 include 'header.php';
 ?>
-
 
 <section class="dsdl-hero text-center" style="position: relative; height: 40vh; background-image: url('images1/about-bg.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center;">
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4);"></div>
     <h1 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;"><?= seo_e($page['h1']) ?></h1>
 </section>
 
+<?php render_top_answer($page); ?>
 
-<section class="mt-5">
-<div class="container">
-<?php render_page_lead($page); ?>
-</div>
-</section>
+<?php render_boxes([
+    seo_box('Reasons', <<<'HTML'
+<ul>
+    <li>Personal style</li>
+    <li>A special occasion</li>
+</ul>
+HTML),
+    seo_box('Symptoms to check first', <<<'HTML'
+<p>Tooth jewellery is not suitable while you have tooth decay, gum disease, weak enamel or sensitive teeth.</p>
+HTML),
+    seo_box('Treatment', <<<'HTML'
+<ol>
+    <li><strong>Check:</strong> the dentist examines the tooth and gum.</li>
+    <li><strong>Discussion:</strong> you hear the risks and how the gem will be removed.</li>
+    <li><strong>Fixing:</strong> the gem is attached with dental material if the dentist finds it suitable.</li>
+    <li><strong>Review:</strong> the dentist checks the tooth and gum later.</li>
+</ol>
+HTML),
+    seo_box('After treatment', <<<'HTML'
+<ul>
+    <li>Brush carefully around the gem.</li>
+    <li>Avoid hard and sticky food.</li>
+    <li>Do not pull at a loose gem. Ask a dentist to remove it.</li>
+    <li>Have the tooth checked regularly.</li>
+</ul>
+HTML),
+], 'images1/services/services_img/s6.png', 'Tooth Jewellery in Vizianagaram'); ?>
 
-<!-- <section class="my-5 dental-steps">
-
-<div class="container mt-5">
-    <div class="row g-4">
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/teeth_jewellery1.png" class="card-img-top" alt="Image 1">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 1:</h5>
-                    <p class="card-text"> The tooth surface is cleaned and prepped for the jewellery application.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/teeth_jewellery2.png" class="card-img-top" alt="Image 2">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 2:</h5> 
-                    <p class="card-text"> A small amount of dental adhesive is applied to bond the jewel securely.
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/teeth_jewellery.png" class="card-img-top" alt="Image 3">
-                </div>
-                <div class="card-body text-center">
-                    <h5 >Step 3:</h5>
-                    <p class="card-text">The jewel is set in place, polished, and checked for a perfect fit.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-</section> -->
-
-
-<section class="my-5 service_bg_page" aria-labelledby="patient-questions">
-    <div class="container my-4 dental-steps">
-        <h2 id="patient-questions" class="text-center mb-4">Common questions</h2>
-        <!-- Row 1: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][0][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][0][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][1][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][1][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Row 2: 1st and 3rd columns are empty, 2nd column contains an image -->
-        <div class="row my-5">
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <!-- <img src="images1/services/1.png" class="card-img-top" alt="Image"> -->
-                    <img src="images1/services/services_img/s6.png" class="card-img-top" alt="Tooth Jewellery in Vizianagaram">
-                    <!-- <div class="card-body">
-                    <img src="images1/services/1.png" alt="" class="img-fluid">
-                </div> -->
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-        </div>
-
-        <!-- Row 3: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][2][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][2][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][3][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][3][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<?php render_related($page); render_cta($page); ?>
-
+<?php render_page_faq($page); ?>
+<?php render_buttons([['Ask a dentist', seo_href('S18'), 'fa-phone']]); ?>
+<?php render_related($page); ?>
 <?php include 'footer.php'; ?>

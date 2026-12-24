@@ -9,133 +9,54 @@ include 'header.php';
     <h1 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;"><?= seo_e($page['h1']) ?></h1>
 </section>
 
+<?php render_top_answer($page); ?>
 
-<section class="mt-5">
-<div class="container">
-<?php render_page_lead($page); ?>
-</div>
-</section>
+<?php render_boxes([
+    seo_box('Reasons', <<<'HTML'
+<ul>
+    <li>Stains that whitening cannot remove</li>
+    <li>Small chips</li>
+    <li>Small gaps</li>
+    <li>Teeth that look uneven or short</li>
+</ul>
+HTML),
+    seo_box('Symptoms', <<<'HTML'
+<ul>
+    <li>Visible chips or worn edges</li>
+    <li>Uneven colour</li>
+    <li>Spaces between front teeth</li>
+</ul>
+<p>Treat tooth decay, gum disease and pain before planning veneers.</p>
+HTML),
+    seo_box('Treatment', <<<'HTML'
+<ol>
+    <li><strong>Check:</strong> the dentist examines your teeth, gums and bite.</li>
+    <li><strong>Plan:</strong> you discuss the colour, shape and other options.</li>
+    <li><strong>Preparation:</strong> a thin layer of enamel is usually removed. Enamel does not grow back.</li>
+    <li><strong>Record:</strong> a scan or mould is taken for porcelain veneers.</li>
+    <li><strong>Fitting:</strong> the dentist checks the look and fit, then fixes the veneer.</li>
+</ol>
+HTML),
+    seo_box('After treatment', <<<'HTML'
+<ul>
+    <li>Do not bite nails, pens or hard food.</li>
+    <li>Brush and clean between your teeth every day.</li>
+    <li>Tell the dentist if you grind your teeth. You may need a night guard.</li>
+    <li>Keep regular checks.</li>
+</ul>
+HTML),
+], 'images1/services/services_img/s9.png', 'Dental Veneers in Vizianagaram'); ?>
 
-<!-- <section class="my-5 service_bg_page">
-<div class="container mt-5">
-    <div class="row g-4">
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/veneer1.png" class="card-img-top" alt="Image 1">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 1:</h5>
-                    <p class="card-text">  The dentist prepares the tooth by removing a thin layer of enamel.</p>
-                </div>
-            </div>
-        </div>
+<?php render_below_boxes(null, [
+    seo_section('Porcelain or composite?', seo_table('veneer-materials', ['Question', 'Porcelain', 'Composite'], [
+        ['How many visits?', 'More than one', 'Often one'],
+        ['Does it stain?', 'Less easily', 'More easily'],
+        ['How long does it last on average?', 'About 10 to 15 years', 'About 5 to 7 years'],
+    ]), 'veneer-materials'),
+    seo_section('What affects the cost?', '<p>The cost depends on the material, the number of teeth and any treatment needed first.</p>'),
+]); ?>
 
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/veneer2.png" class="card-img-top" alt="Image 2">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 2:</h5>
-                    <p class="card-text"> Impressions are taken, and custom veneers are crafted for a perfect fit.
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/veneers3.png" class="card-img-top" alt="Image 3">
-                </div>
-                <div class="card-body text-center">
-                    <h5 >Step 3:</h5>
-                    <p class="card-text">The veneers are bonded to the teeth, instantly enhancing your smile.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-</section> -->
-
-
-<section class="my-5 service_bg_page" aria-labelledby="patient-questions">
-    <div class="container my-4 dental-steps">
-        <h2 id="patient-questions" class="text-center mb-4">Common questions</h2>
-        <!-- Row 1: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][0][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][0][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][1][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][1][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Row 2: 1st and 3rd columns are empty, 2nd column contains an image -->
-        <div class="row">
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <!-- <img src="images1/services/1.png" class="card-img-top" alt="Image"> -->
-                    <img src="images1/services/services_img/s9.png" class="card-img-top" alt="Dental Veneers in Vizianagaram">
-                    <!-- <div class="card-body">
-                    <img src="images1/services/1.png" alt="" class="img-fluid">
-                </div> -->
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-        </div>
-
-        <!-- Row 3: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][2][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][2][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][3][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][3][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<?php render_related($page); render_cta($page); ?>
-
-
-
-
-
+<?php render_page_faq($page); ?>
+<?php render_buttons([['Book a veneer consultation', seo_href('S30'), 'fa-calendar-check']]); ?>
+<?php render_related($page); ?>
 <?php include 'footer.php'; ?>

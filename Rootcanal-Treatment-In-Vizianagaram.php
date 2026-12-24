@@ -67,7 +67,7 @@ include 'header.php';
         </div>
 
         <div class="card root-canal-image">
-            <img src="images1/services/services_img/rootcanal.jpg" class="card-img-top" alt="Root Canal Treatment in Vizianagaram">
+            <img loading="lazy" src="images1/services/services_img/rootcanal.jpg" class="card-img-top" alt="Root Canal Treatment in Vizianagaram">
         </div>
 
         <div class="card">

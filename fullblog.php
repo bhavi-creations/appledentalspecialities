@@ -43,6 +43,12 @@ $video = $blog['video'];
 $telugu_title = !empty($blog['telugu_title']) ? $blog['telugu_title'] : $title;
 $telugu_main_content = !empty($blog['telugu_main_content']) ? $blog['telugu_main_content'] : $main_content;
 $telugu_full_content = !empty($blog['telugu_full_content']) ? $blog['telugu_full_content'] : $full_content;
+// Articles 73, 79 and 81: keep the article title as the only H1. H1s inside the body become H2s; words unchanged.
+if (in_array((int) $blog_id, [73, 79, 81], true)) {
+    foreach (['main_content', 'full_content', 'telugu_main_content', 'telugu_full_content'] as $part) {
+        $$part = preg_replace('~<(/?)h1(?=[\s>])~i', '<$1h2', (string) $$part);
+    }
+}
 $service = $blog['service'];
 
 $stmt->close();
@@ -239,6 +245,11 @@ HTML;
                             <div id="full-te" lang="te" style="display:none;"><?= $telugu_full_content ?></div>
                         </div>
                     </div>
+<?php if ((int) $blog_id === 63): // Article 63 links to the Braces page. ?>
+                    <nav class="seo-related mt-4" aria-label="Related treatment">
+<?php render_related_list(['S35'], ['related_text' => ['S35' => 'Braces']]); ?>
+                    </nav>
+<?php endif; ?>
 
                     <div class="d-flex justify-content-center mt-5">
                         <button id="like-btn" class="btn btn-outline-success me-3">👍 Like (<span id="like-count"><?= $likes_count ?></span>)</button>

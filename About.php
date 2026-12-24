@@ -75,7 +75,7 @@ include 'header.php';
                             <div class="col-12 col-lg-6">
 
                                 <div class="dsdl1-about-image" style="background-image: url('images1/home/what.png');">
-                                    <!-- <img src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
+                                    <!-- <img loading="lazy" src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
                                 </div>
 
 
@@ -108,7 +108,7 @@ include 'header.php';
                             <div class="col-12 col-lg-6">
 
                                 <div class="dsdl1-about-image" style="background-image: url('images1/home/mission.png');">
-                                    <!-- <img src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
+                                    <!-- <img loading="lazy" src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
                                 </div>
                             </div>
                         </div>
@@ -135,7 +135,7 @@ include 'header.php';
                             </div>
                             <div class="col-12 col-lg-6">
                                 <div class="dsdl1-about-image" style="background-image: url('images1/home/vision.png');">
-                                    <!-- <img src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
+                                    <!-- <img loading="lazy" src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
                                 </div>
                             </div>
                         </div>
@@ -147,7 +147,7 @@ include 'header.php';
 
             <!-- Image Section -->
             <!-- <div class="dsdl1-about-image" style="background-image: url('https://appledentalvzm.in/images1/apple.jpg');">
-                <img src="images1/apple.jpg" alt="About Us Image" class="responsive-image">
+                <img loading="lazy" src="images1/apple.jpg" alt="About Us Image" class="responsive-image">
             </div> -->
         </div>
         </div>
@@ -174,7 +174,7 @@ include 'header.php';
                 <!-- Left Side Image -->
                 <div class="col-md-6 text-center" data-aos="fade-right">
                     <div class="image-container">
-                        <img src="images1/Dr.kalyan-chakravarthy.JPG" alt="Dr. Kalyan Chakravarthy" class="img-fluid rounded shadow">
+                        <img loading="lazy" src="images1/Dr.kalyan-chakravarthy.JPG" alt="Dr. Kalyan Chakravarthy" class="img-fluid rounded shadow">
                     </div>
                 </div>
                 <!-- Right Side Content -->

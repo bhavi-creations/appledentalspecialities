@@ -4,140 +4,60 @@ $page = seo_page('S06');
 include 'header.php';
 ?>
 
-
 <section class="dsdl-hero text-center" style="position: relative; height: 40vh; background-image: url('images1/about-bg.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center;">
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4);"></div>
     <h1 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;"><?= seo_e($page['h1']) ?></h1>
 </section>
 
+<?php render_top_answer($page); ?>
 
-<section class="mt-5">
-    <div class="container">
-        <?php render_page_lead($page); ?>
-    </div>
-</section>
+<?php render_boxes([
+    seo_box('Reasons', <<<'HTML'
+<ul>
+    <li>Deep spaces between the gum and tooth that remain after cleaning</li>
+    <li>Gums that have pulled back and exposed the root</li>
+    <li>Bone loss around teeth</li>
+    <li>Extra gum tissue that makes cleaning difficult</li>
+</ul>
+HTML),
+    seo_box('Symptoms', <<<'HTML'
+<ul>
+    <li>Bleeding or swelling that keeps coming back</li>
+    <li>Teeth that look longer</li>
+    <li>Loose teeth</li>
+    <li>Bad breath that does not go away</li>
+</ul>
+HTML),
+    seo_box('Treatment', <<<'HTML'
+<ol>
+    <li><strong>Check:</strong> the dentist measures the spaces around the teeth and reviews X-rays.</li>
+    <li><strong>Cleaning first:</strong> normal or deep cleaning is usually done before surgery is considered.</li>
+    <li><strong>Numbing:</strong> a local anaesthetic numbs the area.</li>
+    <li><strong>Surgery:</strong> the gum may be lifted for cleaning, reshaped or covered with a graft.</li>
+    <li><strong>Stitches:</strong> the gum is placed back and stitched if needed.</li>
+</ol>
+HTML),
+    seo_box('After treatment', <<<'HTML'
+<ul>
+    <li>Take medicines exactly as prescribed.</li>
+    <li>Eat soft food and avoid chewing on that side.</li>
+    <li>Clean the area only as the dentist advises.</li>
+    <li>Do not smoke or chew tobacco.</li>
+    <li>Attend every review.</li>
+</ul>
+<p>Call the clinic if bleeding does not stop, swelling increases or you have a fever.</p>
+HTML),
+], 'images1/services/services_img/s12.png', 'Gum Surgery in Vizianagaram'); ?>
 
-<!-- <section class="my-5 dental-steps">
+<?php render_below_boxes(null, [
+    seo_section('Types of gum surgery', seo_table('gum-surgery-types', ['Type', 'Purpose'], [
+        ['Flap surgery', 'Lifts the gum to clean the roots and deep areas'],
+        ['Gum graft', 'Covers an exposed root'],
+        ['Gum reshaping', 'Removes or shapes extra gum'],
+    ]), 'gum-surgery-types'),
+]); ?>
 
-<div class="container mt-5">
-    <div class="row g-4">
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/gumsergery.png" class="card-img-top" alt="Image 1">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 1:</h5>
-                    <p class="card-text"> The dentist numbs the area and makes small incisions to access the gums.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/28.png" class="card-img-top" alt="Image 2">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 2:</h5>
-                    <p class="card-text"> Diseased tissue is removed, and the gums are reshaped or grafted if needed.
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/29.png" class="card-img-top" alt="Image 3">
-                </div>
-                <div class="card-body text-center">
-                    <h5 >Step 3:</h5>
-                    <p class="card-text">The gums are sutured back in place, and proper aftercare ensures healing</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-</section> -->
-
-
-    <section class="my-5   service_bg_page" aria-labelledby="patient-questions">
-        <div class="container my-4 dental-steps">
-        <h2 id="patient-questions" class="text-center mb-4">Common questions</h2>
-            <!-- Row 1: 1st and 3rd columns with cards, 2nd column is empty -->
-            <div class="row">
-                <div class="col-md-4">
-                    <div class="card">
-                        <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][0][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][0][1]) ?></p>
-                    </div>
-                    </div>
-                </div>
-                <div class="col-md-4 empty-column">
-                    <!-- Empty -->
-                </div>
-                <div class="col-md-4">
-                    <div class="card">
-                        <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][1][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][1][1]) ?></p>
-                    </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Row 2: 1st and 3rd columns are empty, 2nd column contains an image -->
-            <div class="row">
-                <div class="col-md-4 empty-column">
-                    <!-- Empty -->
-                </div>
-                <div class="col-md-4">
-                    <div class="card">
-                        <!-- <img src="images1/services/1.png" class="card-img-top" alt="Image"> -->
-                        <img src="images1/services/services_img/s12.png" class="card-img-top" alt="Gum Surgery in Vizianagaram">
-                        <!-- <div class="card-body">
-                        <img src="images1/services/1.png" alt="" class="img-fluid">
-                    </div> -->
-                    </div>
-                </div>
-                <div class="col-md-4 empty-column">
-                    <!-- Empty -->
-                </div>
-            </div>
-
-            <!-- Row 3: 1st and 3rd columns with cards, 2nd column is empty -->
-            <div class="row">
-                <div class="col-md-4">
-                    <div class="card">
-                        <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][2][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][2][1]) ?></p>
-                    </div>
-                    </div>
-                </div>
-                <div class="col-md-4 empty-column">
-                    <!-- Empty -->
-                </div>
-                <div class="col-md-4">
-                    <div class="card">
-                        <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][3][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][3][1]) ?></p>
-                    </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-<?php render_related($page); render_cta($page); ?>
-
-
-
-
-
+<?php render_page_faq($page); ?>
+<?php render_buttons([['Book a gum assessment', seo_href('S30'), 'fa-calendar-check']]); ?>
+<?php render_related($page); ?>
 <?php include 'footer.php'; ?>

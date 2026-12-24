@@ -250,8 +250,35 @@ include "header.php";
         <div class="dsdl1-section-heading">
             <h4 class=" section-subtitle">GET TO KNOW US</h4>
 
-            <h2 class="font-weight-bold section-title">About <strong>Our Journey</strong></h2>
-            <?php render_page_lead($page); ?>
+            <h2 class="font-weight-bold section-title">About <strong>Apple Dental Specialities</strong></h2>
+            <div class="seo-lead">
+                <p class="seo-intro"><?= seo_e($page['about']) ?></p>
+            </div>
+        </div>
+
+        <!-- What do you need help with? (before the three tabs) -->
+        <div class="seo-lead mb-5">
+            <h2 id="home-help" class="seo-related-title">What do you need help with?</h2>
+            <div class="table-responsive">
+                <table class="table table-bordered mb-0 text-start" aria-labelledby="home-help">
+                    <thead>
+                        <tr>
+                            <th scope="col">Your concern</th>
+                            <th scope="col">Where to start</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Tooth pain, or pain at night</th><td><a href="<?= seo_e(seo_href('S02')) ?>">Root canal treatment</a></td></tr>
+                        <tr><th scope="row">A missing tooth</th><td><a href="<?= seo_e(seo_href('S03')) ?>">Dental implants</a>, or <a href="<?= seo_e(seo_href('S07')) ?>">crowns and bridges</a></td></tr>
+                        <tr><th scope="row">Bleeding or swollen gums</th><td><a href="<?= seo_e(seo_href('S13')) ?>">Gum care</a></td></tr>
+                        <tr><th scope="row">Crooked teeth or gaps</th><td><a href="<?= seo_e(seo_href('S35')) ?>">Braces</a> or <a href="<?= seo_e(seo_href('S09')) ?>">clear aligners</a></td></tr>
+                        <tr><th scope="row">Yellow or stained teeth</th><td><a href="<?= seo_e(seo_href('S11')) ?>">Teeth whitening</a></td></tr>
+                        <tr><th scope="row">Wisdom tooth pain</th><td><a href="<?= seo_e(seo_href('S04')) ?>">Tooth extraction</a></td></tr>
+                        <tr><th scope="row">Your child’s teeth</th><td><a href="<?= seo_e(seo_href('S15')) ?>">Children’s dental care</a></td></tr>
+                        <tr><th scope="row">Using a government health card</th><td><a href="<?= seo_e(seo_href('S17')) ?>">EHS dental treatment</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
         </div>
 
         <!-- Content and Image Row -->
@@ -295,7 +322,7 @@ include "header.php";
 
                                 </p> -->
                                 <p>
-                                    At Apple Dental Specialities, recognized as one of the best dental Clinic in Vizianagaram and a trusted best dental Clinic in Vizianagaram, we are dedicated to improving your oral health with modern dental technology and advanced treatment solutions. Whether you need routine dental check-ups or specialized procedures, our team focuses on delivering high-quality care tailored to your needs.
+                                    At Apple Dental Specialities, we are dedicated to improving your oral health with modern dental technology and advanced treatment solutions. Whether you need routine dental check-ups or specialized procedures, our team focuses on delivering high-quality care tailored to your needs.
                                 </p>
 
                                 <p>
@@ -312,7 +339,7 @@ include "header.php";
                             <div class="col-12 col-lg-6">
 
                                 <div class="dsdl1-about-image" style="background-image: url('images1/home/what.png');">
-                                    <!-- <img src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
+                                    <!-- <img loading="lazy" src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
                                 </div>
 
 
@@ -336,11 +363,11 @@ include "header.php";
 
 
                                 <p>
-                                    At our clinic, recognized as the best dental clinic in Vizianagaram, we provide exceptional dental care with a strong commitment to excellence, innovation, and patient comfort. Our experienced team uses advanced dental technology and personalized treatment plans to ensure every patient receives high-quality and reliable dental care.
+                                    At our clinic, we provide exceptional dental care with a strong commitment to excellence, innovation, and patient comfort. Our experienced team uses advanced dental technology and personalized treatment plans to ensure every patient receives high-quality and reliable dental care.
                                 </p>
 
                                 <p>
-                                    As trusted root canal specialists in Vizianagaram, we deliver safe, painless, and effective treatments that restore oral health and confident smiles. We focus on creating a welcoming environment where patients feel comfortable and informed, helping them make the right decisions for long-term oral health and a lifetime of healthy smiles
+                                    We provide root canal and other dental treatments that help restore oral health. We focus on creating a welcoming environment where patients feel comfortable and informed, helping them make the right decisions for long-term oral health and a lifetime of healthy smiles
                                 </p>
 
                                 <ul>
@@ -354,7 +381,7 @@ include "header.php";
                             <div class="col-12 col-lg-6">
 
                                 <div class="dsdl1-about-image" style="background-image: url('images1/home/mission.png');">
-                                    <!-- <img src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
+                                    <!-- <img loading="lazy" src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
                                 </div>
                             </div>
                         </div>
@@ -381,7 +408,7 @@ include "header.php";
                             </div>
                             <div class="col-12 col-lg-6">
                                 <div class="dsdl1-about-image" style="background-image: url('images1/home/vision.png');">
-                                    <!-- <img src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
+                                    <!-- <img loading="lazy" src="images1/apple.jpg" alt="About Us Image" class="responsive-image"> -->
                                 </div>
                             </div>
                         </div>
@@ -393,7 +420,7 @@ include "header.php";
 
             <!-- Image Section -->
             <!-- <div class="dsdl1-about-image" style="background-image: url('https://appledentalvzm.in/images1/apple.jpg');">
-                <img src="images1/apple.jpg" alt="About Us Image" class="responsive-image">
+                <img loading="lazy" src="images1/apple.jpg" alt="About Us Image" class="responsive-image">
             </div> -->
         </div>
     </div>
@@ -426,7 +453,7 @@ include "header.php";
             <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="100">
                 <div class="box">
                     <div class="img-box">
-                        <img src="./images1/icons/dental-implant.png" alt="Dental Implants">
+                        <img loading="lazy" src="./images1/icons/dental-implant.png" alt="Dental Implants">
                     </div>
                     <div class="detail-box">
                         <h4>Dental Implants</h4>
@@ -440,7 +467,7 @@ include "header.php";
             <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="200">
                 <div class="box">
                     <div class="img-box">
-                        <img src="./images1/icons/root-canal.png" alt="Root Canal">
+                        <img loading="lazy" src="./images1/icons/root-canal.png" alt="Root Canal">
                     </div>
                     <div class="detail-box">
                         <h4>Root Canal</h4>
@@ -454,7 +481,7 @@ include "header.php";
             <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="300">
                 <div class="box">
                     <div class="img-box">
-                        <img src="./images1/icons/invisible.png" alt="Invisalign Braces">
+                        <img loading="lazy" src="./images1/icons/invisible.png" alt="Invisalign Braces">
                     </div>
                     <div class="detail-box">
                         <h4>Clear aligners</h4>
@@ -468,7 +495,7 @@ include "header.php";
             <div class="col-lg-3 col-md-6 col-sm-6 mb-4" data-aos="fade-up" data-aos-delay="400">
                 <div class="box">
                     <div class="img-box">
-                        <img src="./images1/icons/smile.png" alt="Smile Makeover">
+                        <img loading="lazy" src="./images1/icons/smile.png" alt="Smile Makeover">
                     </div>
                     <div class="detail-box">
                         <h4>Smile Makeover</h4>
@@ -534,7 +561,7 @@ include "header.php";
         <!-- Section Heading -->
         <div class="section-heading" data-aos="fade-up">
             <h4 class="text-primary section-subtitle" style="color: #ea232c !important;">WHAT SETS US APART</h4>
-            <h2 class="font-weight-bold section-title">Why<strong style="color: #f8f6f6;"> Choose Us</strong> </h2>
+            <h2 class="font-weight-bold section-title">Why<strong style="color: #f8f6f6;"> patients choose us</strong> </h2>
             <p class="text-muted section-description" style="color: #ebdcdcde !important;">Here’s why we are trusted by thousands for their dental needs.</p>
 
         </div>
@@ -545,31 +572,31 @@ include "header.php";
                 <!-- <div class="whyChoose-left">
                     <div class="whychoose-slider">
                         <div class="whychoose-singleslide">
-                            <img src="https://appledentalvzm.in/images1/1.jpg" alt="State-of-the-art Facilities">
+                            <img loading="lazy" src="https://appledentalvzm.in/images1/1.jpg" alt="State-of-the-art Facilities">
                         </div>
                         <div class="whychoose-singleslide">
-                            <img src="https://appledentalvzm.in/images1/2.jpg" alt="Expert Care Team">
+                            <img loading="lazy" src="https://appledentalvzm.in/images1/2.jpg" alt="Expert Care Team">
                         </div>
                         <div class="whychoose-singleslide">
-                            <img src="https://appledentalvzm.in/images1/3.jpg" alt="Patient-Focused Services">
+                            <img loading="lazy" src="https://appledentalvzm.in/images1/3.jpg" alt="Patient-Focused Services">
                         </div>
                         <div class="whychoose-singleslide">
-                            <img src="https://appledentalvzm.in/images1/4.jpg" alt="State-of-the-art Facilities">
+                            <img loading="lazy" src="https://appledentalvzm.in/images1/4.jpg" alt="State-of-the-art Facilities">
                         </div>
                         <div class="whychoose-singleslide">
-                            <img src="https://appledentalvzm.in/images1/5.jpg" alt="Expert Care Team">
+                            <img loading="lazy" src="https://appledentalvzm.in/images1/5.jpg" alt="Expert Care Team">
                         </div>
                         <div class="whychoose-singleslide">
-                            <img src="https://appledentalvzm.in/images1/6.jpg" alt="Patient-Focused Services">
+                            <img loading="lazy" src="https://appledentalvzm.in/images1/6.jpg" alt="Patient-Focused Services">
                         </div>
                         <div class="whychoose-singleslide">
-                            <img src="https://appledentalvzm.in/images1/7.jpg" alt="State-of-the-art Facilities">
+                            <img loading="lazy" src="https://appledentalvzm.in/images1/7.jpg" alt="State-of-the-art Facilities">
                         </div>
                         <div class="whychoose-singleslide">
-                            <img src="https://appledentalvzm.in/images1/8.jpg" alt="Expert Care Team">
+                            <img loading="lazy" src="https://appledentalvzm.in/images1/8.jpg" alt="Expert Care Team">
                         </div>
                         <div class="whychoose-singleslide">
-                            <img src="https://appledentalvzm.in/images1/9.jpg" alt="Patient-Focused Services">
+                            <img loading="lazy" src="https://appledentalvzm.in/images1/9.jpg" alt="Patient-Focused Services">
                         </div>
                     </div>
                 </div> -->
@@ -577,47 +604,47 @@ include "header.php";
                     <div class="swiper-wrapper">
                         <!-- Image 1 -->
                         <div class="swiper-slide custom-slide">
-                            <img src="images1/1.png" alt="Dental chair and overhead light in a treatment room">
+                            <img loading="lazy" src="images1/1.png" alt="Dental chair and overhead light in a treatment room">
                         </div>
 
                         <!-- Image 2 -->
                         <div class="swiper-slide custom-slide">
-                            <img src="images1/2.png" alt="Dental chair with an instrument unit and monitor">
+                            <img loading="lazy" src="images1/2.png" alt="Dental chair with an instrument unit and monitor">
                         </div>
 
                         <!-- Image 3 -->
                         <div class="swiper-slide custom-slide">
-                            <img src="images1/3.png" alt="Clinic treatment area with several dental chairs">
+                            <img loading="lazy" src="images1/3.png" alt="Clinic treatment area with several dental chairs">
                         </div>
 
                         <!-- Image 4 -->
                         <div class="swiper-slide custom-slide">
-                            <img src="images1/4.png" alt="Dental team assisting with an examination">
+                            <img loading="lazy" src="images1/4.png" alt="Dental team assisting with an examination">
                         </div>
 
                         <!-- Image 5 -->
                         <div class="swiper-slide custom-slide">
-                            <img src="images1/5.png" alt="Dentist and assistant working beside a dental chair">
+                            <img loading="lazy" src="images1/5.png" alt="Dentist and assistant working beside a dental chair">
                         </div>
 
                         <!-- Image 6 -->
                         <!-- <div class="swiper-slide custom-slide">
-                            <img src="images1/6.png" alt="Image 6">
+                            <img loading="lazy" src="images1/6.png" alt="Image 6">
                         </div> -->
 
                         <!-- Image 7 -->
                         <div class="swiper-slide custom-slide">
-                            <img src="images1/7.png" alt="Dental team preparing instruments during a visit">
+                            <img loading="lazy" src="images1/7.png" alt="Dental team preparing instruments during a visit">
                         </div>
 
                         <!-- Image 8 -->
                         <div class="swiper-slide custom-slide">
-                            <img src="images1/8.png" alt="Dentist examining a patient under a treatment light">
+                            <img loading="lazy" src="images1/8.png" alt="Dentist examining a patient under a treatment light">
                         </div>
 
                         <!-- Image 9 -->
                         <div class="swiper-slide custom-slide">
-                            <img src="images1/9.png" alt="Dentist using an overhead light during an examination">
+                            <img loading="lazy" src="images1/9.png" alt="Dentist using an overhead light during an examination">
                         </div>
                     </div>
 
@@ -670,7 +697,7 @@ include "header.php";
                                 <i class="fa-solid fa-tooth"></i>
                             </div>
                             <div class="blurb-text">
-                                <h4>100% hygienic and safe for You and Your Family</h4>
+                                <h4><strong>Rated by patients:</strong> 4.9 on Google from more than 1,200 reviews</h4>
                             </div>
                         </div>
                     </div>
@@ -680,7 +707,7 @@ include "header.php";
                                 <i class="fa-solid fa-tooth"></i>
                             </div>
                             <div class="blurb-text">
-                                <h4>Highly Trained and Skilled Team of Dentists</h4>
+                                <h4><strong>Since 2010:</strong> the same founder still leads the clinic</h4>
                             </div>
                         </div>
                     </div>
@@ -690,7 +717,7 @@ include "header.php";
                                 <i class="fa-solid fa-tooth"></i>
                             </div>
                             <div class="blurb-text">
-                                <h4>State-of-the-Art Equipment and now with AI for Accurate Diagnosis</h4>
+                                <h4><strong>Open every day:</strong> 9 AM to 9 PM, and 9 AM to 2 PM on Tuesday</h4>
                             </div>
                         </div>
                     </div>
@@ -700,7 +727,7 @@ include "header.php";
                                 <i class="fa-solid fa-tooth"></i>
                             </div>
                             <div class="blurb-text">
-                                <h4>Personalized Treatment Plans Tailored to Your Needs</h4>
+                                <h4><strong>EHS accepted:</strong> the EHS desk helps you check eligibility and approval</h4>
                             </div>
                         </div>
                     </div>
@@ -710,7 +737,7 @@ include "header.php";
                                 <i class="fa-solid fa-tooth"></i>
                             </div>
                             <div class="blurb-text">
-                                <h4>Comprehensive Services Under One Roof</h4>
+                                <h4><strong>Clear plan first:</strong> the dentist explains your options before treatment starts</h4>
                             </div>
                         </div>
                     </div>
@@ -720,7 +747,7 @@ include "header.php";
                                 <i class="fa-solid fa-tooth"></i>
                             </div>
                             <div class="blurb-text">
-                                <h4>Affordable and pocket friendly</h4>
+                                <h4>Many treatments in one place</h4>
                             </div>
                         </div>
                     </div>
@@ -751,11 +778,11 @@ include "header.php";
                 <!-- Doctor Card 1 -->
                 <div class="swiper-slide dsdl-doctor-card" data-aos="zoom-in" data-aos-delay="200">
                     <!-- <div class="dsdl-doctor-image">
-                        <img src="https://appledentalvzm.in/images1/dr.kalyan.jpg" alt="Dr. Kalyan Chakravarthi">
+                        <img loading="lazy" src="https://appledentalvzm.in/images1/dr.kalyan.jpg" alt="Dr. Kalyan Chakravarthi">
                     </div> -->
 
                     <div class="hover-popup-image">
-                        <img src="images1/kalyan.png" alt="Dr. Kalyan" class="img-fluid">
+                        <img loading="lazy" src="images1/kalyan.png" alt="Dr. Kalyan" class="img-fluid">
                     </div>
 
 
@@ -766,7 +793,7 @@ include "header.php";
                 <!-- Doctor Card 2 -->
                 <div class="swiper-slide dsdl-doctor-card" data-aos="zoom-in" data-aos-delay="300">
                     <div class="hover-popup-image">
-                        <img src="images1/madhuri.png" alt="Dr. T. Madhuri" class="img-fluid">
+                        <img loading="lazy" src="images1/madhuri.png" alt="Dr. T. Madhuri" class="img-fluid">
                     </div>
                     <h4>Dr. T. Madhuri</h4>
                     <p>BDS</p>
@@ -775,8 +802,8 @@ include "header.php";
                 <!-- Doctor Card 3 -->
                 <div class="swiper-slide dsdl-doctor-card" data-aos="zoom-in" data-aos-delay="400">
                     <div class="hover-popup-image">
-                        <!-- <img src="https://appledentalvzm.in/images1/Dr.A.da.jpg" alt="Dr. A. Deol Aslesha"> -->
-                        <img src="images1/sarath.png" alt="Dr. A. Deol Aslesha" class="img-fluid">
+                        <!-- <img loading="lazy" src="https://appledentalvzm.in/images1/Dr.A.da.jpg" alt="Dr. A. Deol Aslesha"> -->
+                        <img loading="lazy" src="images1/sarath.png" alt="Dr. A. Deol Aslesha" class="img-fluid">
                     </div>
                     <h4>Dr.Sarath Chandra </h4>
                     <p>Prosthodontist</p>
@@ -785,7 +812,7 @@ include "header.php";
                 <!-- Doctor Card 4 -->
                 <!-- <div class="swiper-slide dsdl-doctor-card" data-aos="zoom-in" data-aos-delay="500">
                     <div class="dsdl-doctor-image">
-                        <img src="https://appledentalvzm.in/images1/Dr.sharon.jpg" alt="Dr. Sharon">
+                        <img loading="lazy" src="https://appledentalvzm.in/images1/Dr.sharon.jpg" alt="Dr. Sharon">
                     </div>
                     <h4>Dr. deol aslesha</h4>
                     <p>BDS</p>
@@ -993,7 +1020,7 @@ include "header.php";
                     // If no video, display main image
                     elseif (!empty($main_image)) {
                         $main_image_path = "./admin/uploads/photos/{$main_image}";
-                        echo "<img class='card-img-top img-fluid' src='{$main_image_path}' alt='Blog Image'>";
+                        echo "<img loading='lazy' class='card-img-top img-fluid' src='{$main_image_path}' alt='Blog Image'>";
                     }
                     echo "<h5 class='card-title my-3'>" . htmlspecialchars($title) . "</h5>";
                     // Display a short portion of the blog content
@@ -1116,6 +1143,26 @@ include "header.php";
     </div>
 </div>
 
+<!-- Visit the clinic (below the patient reviews) -->
+<section class="container mt-5">
+    <div class="seo-lead">
+        <div class="seo-lead-card">
+            <span class="seo-lead-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+            <div class="seo-lead-body">
+                <h2 class="seo-lead-title">Visit the clinic</h2>
+                <p>D.No. 22-1-10, 1st Floor, A.G. Complex, Phool Baugh Road, near Ambatisatram Junction, Vizianagaram 535002</p>
+                <p><strong>Phone:</strong> <a href="tel:+918922273430">08922 273430</a><br>
+                <strong>WhatsApp:</strong> <a href="https://wa.me/919494193344" target="_blank" rel="noopener">9494193344</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+<?php render_buttons([
+    ['Book an appointment', seo_href('S30'), 'fa-calendar-check'],
+    ['Get directions', 'https://maps.app.goo.gl/qMVVdefxxP6HKXB16', 'fa-location-dot'],
+]); ?>
+<?php render_related($page); ?>
+
 
 <style>
     iframe {
@@ -1233,205 +1280,6 @@ include "header.php";
 
 
 <?php render_page_faq($page); ?>
-<?php render_related($page); ?>
-
-<section class="py-5">
-    <div class="container">
-
-        <h2 class="text-center">Frequently Ask Question (FAQ)</h2>
-        <div class="row">
-            <div class="col-12 col-md-6">
-                <div class="accordion">
-                    <!-- Accordion 1 -->
-
-                    <div class="faq_section">
-
-                        <div class="accordion-header" onclick="toggleAccordion(this)">
-                            <h2 class="faq_heading_section">What are dental implants and how do they help?
-
-
-
-                            </h2>
-                            <h2 class="accordion-icon">+</h2>
-                        </div>
-                        <div class="accordion-content">
-                            <p>
-                                Dental implants are titanium-based artificial tooth roots used to permanently replace missing teeth. At Apple Dental Specialties, they restore chewing function, appearance, and prevent bone loss
-                        </div>
-                    </div>
-
-
-
-                    <div class="faq_section">
-
-                        <div class="accordion-header" onclick="toggleAccordion(this)">
-                            <h2 class="faq_heading_section"> Are clear aligners effective for teeth straightening?
-
-                            </h2>
-                            <h2 class="accordion-icon">+</h2>
-                        </div>
-                        <div class="accordion-content">
-                            <p>
-                                Yes, clear aligners are a transparent, removable, and comfortable alternative to metal braces. Apple Dental Specialties offers advanced aligner treatments for effective smile correction
-                        </div>
-                    </div>
-
-
-
-
-                    <!-- Accordion 3 -->
-                    <div class="faq_section">
-                        <div class="accordion-header" onclick="toggleAccordion(this)">
-                            <h2 class="faq_heading_section">What is a smile makeover and who needs it?
-
-
-                            </h2>
-                            <h2 class="accordion-icon">+</h2>
-                        </div>
-                        <div class="accordion-content">
-                            <p>
-                                A smile makeover combines cosmetic procedures like veneers, whitening, and alignment to enhance your smile. It's ideal for those wanting a confident, aesthetically pleasing smile
-                        </div>
-                    </div>
-
-                    <!-- Accordion 4 -->
-                    <div class="faq_section">
-                        <div class="accordion-header" onclick="toggleAccordion(this)">
-                            <h2 class="faq_heading_section"> How does laser dentistry benefit patients?
-
-
-                            </h2>
-                            <h2 class="accordion-icon">+</h2>
-                        </div>
-                        <div class="accordion-content">
-                            <p>
-                                Laser dentistry provides painless, precise treatments for gum issues, cavities, and surgeries. Apple Dental Specialties uses laser technology for faster healing and less discomfort </p>
-                        </div>
-                    </div>
-                    <!-- Accordion 5 -->
-                    <!-- <div class="faq_section">
-              <div class="accordion-header" onclick="toggleAccordion(this)">
-                <h2 class="faq_heading_section">Can cancer be prevented?
-                </h2>
-                <h2 class="accordion-icon">+</h2>
-              </div>
-              <div class="accordion-content">
-                <p>
-                  Not all cancers are preventable, but up to 30-50% of cases can be avoided through healthy lifestyle choices, regular screenings, vaccinations (like HPV), and avoiding carcinogens such as tobacco and processed foods
-                </p>
-              </div> 
-            </div>-->
-
-                </div>
-
-            </div>
-            <div class="col-12 col-md-6">
-
-
-                <div class="accordion">
-                    <!-- Accordion 1 -->
-
-                    <!-- Accordion 2 -->
-
-
-
-                    <div class="faq_section">
-                        <div class="accordion-header" onclick="toggleAccordion(this)">
-                            <h2 class="faq_heading_section"> Is Apple Dental Specialties the best dental clinic in Vizianagaram?
-
-
-                            </h2>
-                            <h2 class="accordion-icon">+</h2>
-                        </div>
-                        <div class="accordion-content">
-                            <p>
-                                Yes, Apple Dental Specialties is known for its expert dentists, modern technology, and personalized dental care, making it a top-rated clinic in Vizianagaram
-                        </div>
-                    </div>
-                    <!-- Accordion 2 -->
-
-
-
-                    <div class="faq_section">
-                        <div class="accordion-header" onclick="toggleAccordion(this)">
-                            <h2 class="faq_heading_section">Who is the best dentist in Vizianagaram for smile design?
-
-
-
-                            </h2>
-                            <h2 class="accordion-icon">+</h2>
-                        </div>
-                        <div class="accordion-content">
-                            <p>
-                                The cosmetic dental team at Apple Dental Specialties is highly experienced in smile design and has transformed numerous smiles with customized treatment plans
-                        </div>
-                    </div>
-
-
-
-                    <!-- Accordion 3 -->
-                    <div class="faq_section">
-                        <div class="accordion-header" onclick="toggleAccordion(this)">
-                            <h2 class="faq_heading_section">Do you provide painless dental treatments?
-
-
-                            </h2>
-                            <h2 class="accordion-icon">+</h2>
-                        </div>
-                        <div class="accordion-content">
-                            <p>
-                                Absolutely. We specialize in pain-free dental care using techniques like laser dentistry, digital scanning, and gentle sedation methods to ensure patient comfort
-                        </div>
-                    </div>
-                    <!-- Accordion 4 -->
-                    <div class="faq_section">
-                        <div class="accordion-header" onclick="toggleAccordion(this)">
-                            <h2 class="faq_heading_section">How can I book an appointment at Apple Dental Specialties?
-
-                            </h2>
-                            <h2 class="accordion-icon">+</h2>
-                        </div>
-                        <div class="accordion-content">
-                            <p>
-                                You can book an appointment by calling our clinic or visiting our official website. Walk-ins are accepted based on availability
-                        </div>
-                    </div>
-                    <!-- Accordion 5 -->
-                    <!-- <div class="faq_section">
-              <div class="accordion-header" onclick="toggleAccordion(this)">
-                <h2 class="faq_heading_section"> Can cancer be cured if detected early?
-                </h2>
-                <h2 class="accordion-icon">+</h2>
-              </div>
-              <div class="accordion-content">
-                <p>
-                  Yes, many types of cancer can be effectively treated or even cured if detected at an early stage. Regular screenings, awareness of symptoms, and early intervention improve survival rates significantly
-                </p>
-              </div>
-            </div> -->
-
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-
-
-
-
-<script>
-    function toggleAccordion(header) {
-        const content = header.nextElementSibling;
-        const icon = header.querySelector(".accordion-icon");
-
-        content.classList.toggle("open");
-        icon.classList.toggle("rotate");
-
-        icon.textContent = content.classList.contains("open") ? "−" : "+";
-    }
-</script>
 
 
 

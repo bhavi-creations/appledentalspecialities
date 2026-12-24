@@ -24,7 +24,7 @@ include 'header.php';
             <!-- Doctor 1 -->
             <div class="col-md-4 mb-4">
                 <div class="doctor-card">
-                    <img src="images1/kalyan.png" alt="Dr. Kalyan Chakravarthy" class="img-fluid">
+                    <img loading="lazy" src="images1/kalyan.png" alt="Dr. Kalyan Chakravarthy" class="img-fluid">
                     <div class="doctor-card-body">
                         <h4>Dr. Kalyan Chakravarty</h4>
                         <p class="doctor-qualification">B.D.S</p>
@@ -42,7 +42,7 @@ include 'header.php';
             <!-- Doctor 2 -->
             <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
                 <div class="doctor-card">
-                    <img src="images1/madhuri.png" alt="Dr. T. Madhuri" class="img-fluid rounded">
+                    <img loading="lazy" src="images1/madhuri.png" alt="Dr. T. Madhuri" class="img-fluid rounded">
                     <div class="doctor-card-body text-center">
                         <h4>Dr. T. Madhuri</h4>
                         <p>B.D.S</p>
@@ -60,7 +60,7 @@ include 'header.php';
 
             <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="400">
                 <div class="doctor-card">
-                    <img src="images1/sarath.png" alt="Dr. A. Deol Aslesha" class="img-fluid rounded">
+                    <img loading="lazy" src="images1/sarath.png" alt="Dr. A. Deol Aslesha" class="img-fluid rounded">
                     <div class="doctor-card-body text-center">
                         <h4>Dr.Sarath Chandra </h4>
 
@@ -78,7 +78,7 @@ include 'header.php';
 
             <!-- <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
                     <div class="doctor-card">
-                        <img src="images1/Dr.sharon.jpg" alt="Dr. B. Sharon" class="img-fluid rounded">
+                        <img loading="lazy" src="images1/Dr.sharon.jpg" alt="Dr. B. Sharon" class="img-fluid rounded">
                         <div class="doctor-card-body text-center">
                             <h4>Dr. A. Deol Aslesha</h4>
                             <p>B.D.S</p>
@@ -112,7 +112,7 @@ include 'header.php';
             <!-- Manager 1 -->
             <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
                 <div class="doctor-card">
-                    <img src="images1/k.kiran.jpg" alt="Mr. K. Kiran Kumar" class="img-fluid rounded">
+                    <img loading="lazy" src="images1/k.kiran.jpg" alt="Mr. K. Kiran Kumar" class="img-fluid rounded">
                     <div class="doctor-card-body text-center">
                         <h4>Mr. K. Kiran Kumar</h4>
                         <p>Supervisor</p>
@@ -127,7 +127,7 @@ include 'header.php';
             <!-- Manager 2 -->
             <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
                 <div class="doctor-card">
-                    <img src="images1/k.radha.jpg" alt="Mrs. K. Radha" class="img-fluid rounded">
+                    <img loading="lazy" src="images1/k.radha.jpg" alt="Mrs. K. Radha" class="img-fluid rounded">
                     <div class="doctor-card-body text-center">
                         <h4>Mrs. K. Radha</h4>
                         <p>Manager | Patient Counsellor</p>
@@ -162,7 +162,7 @@ include 'header.php';
     </div>
     <div class="row justify-content-center">
         <div class="col-md-8" data-aos="fade-up" data-aos-delay="200">
-            <img src="images1/banner6.jpg" alt="Our Auxiliary Team" class="img-fluid rounded shadow">
+            <img loading="lazy" src="images1/banner6.jpg" alt="Our Auxiliary Team" class="img-fluid rounded shadow">
         </div>
     </div>
 </section>

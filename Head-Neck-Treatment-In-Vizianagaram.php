@@ -1,139 +1,56 @@
 <?php
+// Needs Bhavi Creations approval before it goes live. Covers examination and referral only.
 require_once __DIR__ . '/includes/page-sections.php';
 $page = seo_page('S16');
 include 'header.php';
 ?>
-
 
 <section class="dsdl-hero text-center" style="position: relative; height: 40vh; background-image: url('images1/about-bg.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center;">
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4);"></div>
     <h1 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;"><?= seo_e($page['h1']) ?></h1>
 </section>
 
+<?php render_top_answer($page); ?>
 
-<section class="mt-5">
-<div class="container">
-<?php render_page_lead($page); ?>
-</div>
-</section>
+<?php render_boxes([
+    seo_box('Reasons', <<<'HTML'
+<ul>
+    <li>A mouth ulcer that does not heal</li>
+    <li>A lump in the mouth, lip, jaw or neck</li>
+    <li>Swelling from a dental infection</li>
+    <li>An injury to the face or jaw</li>
+</ul>
+HTML),
+    seo_box('Symptoms', <<<'HTML'
+<ul>
+    <li>An ulcer that lasts more than three weeks</li>
+    <li>A red or white patch in the mouth</li>
+    <li>Difficulty swallowing, or a change in your voice</li>
+    <li>A lump that does not go away</li>
+    <li>Difficulty opening your mouth</li>
+</ul>
+HTML),
+    seo_box('Treatment', <<<'HTML'
+<ol>
+    <li><strong>Examination:</strong> the dentist checks your mouth, jaw and neck.</li>
+    <li><strong>Tests:</strong> an X-ray, scan or tissue test may be advised.</li>
+    <li><strong>Dental care:</strong> a dental cause is treated if one is found.</li>
+    <li><strong>Referral:</strong> you are referred to a specialist or hospital if you need further tests or surgery.</li>
+</ol>
+HTML),
+    seo_box('After treatment', <<<'HTML'
+<ul>
+    <li>Keep every specialist appointment.</li>
+    <li>Bring your reports to follow-up visits.</li>
+    <li>Stop tobacco and limit alcohol.</li>
+    <li>Return earlier if the sore or lump changes.</li>
+</ul>
+HTML),
+], 'images1/services/services_img/s3.png', 'Head & Neck Surgery in Vizianagaram'); ?>
 
-<!-- <section class="my-5 dental-steps">
+<?php render_below_boxes('<strong>Go to a hospital immediately</strong> if swelling makes it hard to breathe or swallow, or after a serious face injury.', []); ?>
 
-<div class="container mt-5">
-    <div class="row g-4">
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/headneck1.png" class="card-img-top" alt="Image 1">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 1:</h5>
-                    <p class="card-text"> A thorough diagnosis and imaging tests are conducted to plan the surgery</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/headneck2.png" class="card-img-top" alt="Image 2">
-                </div>
-                <div class="card-body text-center">
-                    <h5 class="card-title">Step 2:</h5>
-                    <p class="card-text"> The surgery is performed using specialized techniques to treat the condition.
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow">
-                <div class="overflow-hidden">
-                    <img src="images1/services/services_img/headneck3.png" class="card-img-top" alt="Image 3">
-                </div>
-                <div class="card-body text-center">
-                    <h5 >Step 3:</h5>
-                    <p class="card-text">Post-operative care and rehabilitation help ensure proper healing and recovery</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-</section> -->
-
-
-<section class="my-5 service_bg_page" aria-labelledby="patient-questions">
-    <div class="container my-4 dental-steps">
-        <h2 id="patient-questions" class="text-center mb-4">Common questions</h2>
-        <!-- Row 1: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][0][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][0][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][1][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][1][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Row 2: 1st and 3rd columns are empty, 2nd column contains an image -->
-        <div class="row">
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <!-- <img src="images1/services/1.png" class="card-img-top" alt="Image"> -->
-                    <img src="images1/services/services_img/s3.png" class="card-img-top" alt="Head & Neck Surgery in Vizianagaram">
-                    <!-- <div class="card-body">
-                    <img src="images1/services/1.png" alt="" class="img-fluid">
-                </div> -->
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-        </div>
-
-        <!-- Row 3: 1st and 3rd columns with cards, 2nd column is empty -->
-        <div class="row">
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][2][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][2][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 empty-column">
-                <!-- Empty -->
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h3 class="card-title h5"><?= seo_e($page['faq'][3][0]) ?></h3>
-                        <p class="card-text"><?= seo_e($page['faq'][3][1]) ?></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<?php render_related($page); render_cta($page); ?>
-
+<?php render_page_faq($page); ?>
+<?php render_buttons([['Book an examination', seo_href('S30'), 'fa-calendar-check']]); ?>
+<?php render_related($page); ?>
 <?php include 'footer.php'; ?>
