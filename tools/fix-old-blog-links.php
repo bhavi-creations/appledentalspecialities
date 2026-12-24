@@ -19,17 +19,18 @@
  */
 
 /*
- * Browser use (no SSH), test site only:
- *   https://bhavi.bhavicreations.com/tools/fix-old-blog-links.php?key=KEY            -> dry run
- *   https://bhavi.bhavicreations.com/tools/fix-old-blog-links.php?key=KEY&apply=1    -> backup + update
+ * Browser use (no SSH), live or test site:
+ *   https://appledentalspecialities.in/tools/fix-old-blog-links.php?key=KEY            -> dry run
+ *   https://appledentalspecialities.in/tools/fix-old-blog-links.php?key=KEY&apply=1    -> backup + update
  * Delete the tools folder from the server when finished.
  */
 const WEB_KEY = '5f3e232821b2711003539c61';
-const WEB_HOST = 'bhavi.bhavicreations.com';
+// Live and test site share one database (Apple_Dental_Blog_Changes), so either address may run it.
+const WEB_HOSTS = ['appledentalspecialities.in', 'www.appledentalspecialities.in', 'bhavi.bhavicreations.com'];
 
 if (PHP_SAPI !== 'cli') {
     $host = strtolower(preg_replace('/:\d+$/', '', $_SERVER['HTTP_HOST'] ?? ''));
-    if ($host !== WEB_HOST || !hash_equals(WEB_KEY, (string) ($_GET['key'] ?? ''))) {
+    if (!in_array($host, WEB_HOSTS, true) || !hash_equals(WEB_KEY, (string) ($_GET['key'] ?? ''))) {
         http_response_code(403); exit("Forbidden.\n");
     }
     header('Content-Type: text/plain; charset=utf-8');

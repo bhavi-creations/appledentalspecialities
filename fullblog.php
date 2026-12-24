@@ -195,6 +195,7 @@ $extra_head = <<<'HTML'
         .fullblogs_section_1 {
             background-color: white !important;
         }
+        .header-item .header-text { color: #212529; }
     </style>
 HTML;
 ?>

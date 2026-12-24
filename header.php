@@ -401,7 +401,7 @@
                       <li><a href="Teeth-Jewellery-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/smile.png" alt=""> Tooth Jewellery</a></li>
                       <li><a href="Child-Pediatric-Dental-Care-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/child.png" alt=""> Child Dental Care</a></li>
                       <li><a href="Head-Neck-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/pain.png" alt=""> Head & Neck <br> Assessment</a></li>
-                      <li><a href="Ehs-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/ehs.png" alt=""> EHS Dental Treatment</a></li>
+                      <li><a href="Ehs-Treatment-In-Vizianagaram" class="dropdown-item"><img src="images1/icons_nav/ehs.png" alt=""> EHS Dental <br> Treatment</a></li>
                     </div>
                   </div>
                 </div>
